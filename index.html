@@ -220,6 +220,8 @@ footer a.copy-mail:hover,footer a.copy-mail:focus-visible{text-decoration:underl
 .hero h1,.hero p{word-break:keep-all;overflow-wrap:break-word}
 .hero-l,.hero-r{display:contents}
 .hero h1 .nb{white-space:nowrap}
+.hero br.wide{display:none}
+@media(min-width:900px){.hero br.wide{display:inline}}
 @media(min-width:900px){
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);column-gap:48px;align-items:start}
 .hero h1{font-size:clamp(24px,3.3vw,35px);word-break:keep-all}
@@ -378,7 +380,7 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 <h1>경험 순서와 공간 구성으로<br>플레이어의 시선과 <span class="nb">선택을 이끕니다.</span></h1>
 </div>
 <div class="hero-r">
-<p>플레이어가 기대하며 시작하고, 시도하며 빠져들고, 만족하며 마치기를 바랍니다.<br>그래서 눈과 손이 닿는 곳을 살피고, 거기에 이유를 담습니다.</p>
+<p>플레이어가 기대하며 시작하고, <br class="wide">시도하며 빠져들고, 만족하며 마치기를 바랍니다.<br>그래서 눈과 손이 닿는 곳을 살피고, <br class="wide">거기에 이유를 담습니다.</p>
 <p class="hmail"><a class="mail copy-mail" href="mailto:nuyknow@gmail.com" title="누르면 주소가 복사됩니다">nuyknow@gmail.com</a></p>
 </div>
 </div></section>
