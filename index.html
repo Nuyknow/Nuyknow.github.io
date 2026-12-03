@@ -64,7 +64,11 @@ ul.plain{color:var(--sub);font-size:14.5px;padding-left:18px}
 .spec th{color:var(--text);font-weight:600;font-size:12.5px;white-space:nowrap}
 .spec td{color:var(--sub)}
 .spec td:first-child{color:var(--text);font-weight:600;white-space:nowrap}
-footer{padding:36px 0;color:var(--sub);font-size:13px;text-align:center}
+footer{padding:28px 0;background:#0f1226;color:#aab1cc;font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;column-gap:16px}
+@media (prefers-color-scheme:dark){footer{background:#0c0f24}}
+footer a.copy-mail{padding-right:4px;color:#8fa6ff;text-decoration:none}
+footer a.copy-mail:hover,footer a.copy-mail:focus-visible{text-decoration:underline}
 
 /* ---------- 첫 화면 요약 ---------- */
 
@@ -215,9 +219,10 @@ footer{padding:36px 0;color:var(--sub);font-size:13px;text-align:center}
 /* B1 첫 화면 2열(데스크톱) + 프로젝트 제목 블록 압축 */
 .hero h1,.hero p{word-break:keep-all;overflow-wrap:break-word}
 .hero-l,.hero-r{display:contents}
+.hero h1 .nb{white-space:nowrap}
 @media(min-width:900px){
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);column-gap:48px;align-items:start}
-.hero h1{font-size:clamp(28px,3.9vw,38px);word-break:keep-all}
+.hero h1{font-size:clamp(24px,3.3vw,35px);word-break:keep-all}
 .hero-l,.hero-r{display:block}
 .hero-r{padding-top:36px}
 .hero-r>p:first-child{margin-top:0}
@@ -237,7 +242,7 @@ footer{padding:36px 0;color:var(--sub);font-size:13px;text-align:center}
 .spec td small{font-size:12px}
 .figs.four:not(.one) img{aspect-ratio:16/10}
 nav a{padding:6px 0}
-footer a.copy-mail{display:inline-block;padding:11px 6px}
+footer a.copy-mail{display:inline-block;padding:11px 4px 11px 6px}
 }
 /* 프로젝트 탭: 작은 대표 이미지 + 제목 + 한 줄 소개 (카드 영역 대체) */
 /* 채보 밀도 막대 그래프 */
@@ -370,10 +375,10 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 
 <section class="hero"><div class="wrap">
 <div class="hero-l">
-<h1>공간과 규칙, 화면으로<br>플레이어의 경험을 설계합니다.</h1>
+<h1>경험 순서와 공간 구성으로<br>플레이어의 시선과 <span class="nb">선택을 이끕니다.</span></h1>
 </div>
 <div class="hero-r">
-<p>레벨 디자인, 시스템 설계, UI/UX 기획을 맡았고, 사운드도 직접 만들었습니다.</p>
+<p>플레이어가 기대하며 시작하고, 시도하며 빠져들고, 만족하며 마치기를 바랍니다.<br>그래서 눈과 손이 닿는 곳을 살피고, 거기에 이유를 담습니다.</p>
 <p class="hmail"><a class="mail copy-mail" href="mailto:nuyknow@gmail.com" title="누르면 주소가 복사됩니다">nuyknow@gmail.com</a></p>
 </div>
 </div></section>
@@ -933,7 +938,7 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 </article>
 </div></section>
 
-<footer>© 2026 박원균 <a class="copy-mail" href="mailto:nuyknow@gmail.com" title="누르면 주소가 복사됩니다">nuyknow@gmail.com</a></footer>
+<footer><div class="wrap"><span>© 2026 박원균</span><a class="copy-mail" href="mailto:nuyknow@gmail.com" title="누르면 주소가 복사됩니다">nuyknow@gmail.com</a></div></footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="이미지 확대" hidden><button type="button" aria-label="닫기">×</button><img alt=""><p></p></div>
