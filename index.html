@@ -19,9 +19,8 @@ nav a{color:var(--sub);text-decoration:none;margin-left:18px;font-size:14px}
 nav a:hover{color:var(--accent)}
 nav b{font-size:15px}
 nav .who{display:flex;align-items:baseline;gap:12px;min-width:0}
-nav a.mail{margin-left:0;font-size:13px;white-space:nowrap}
 nav b{white-space:nowrap}
-@media(max-width:520px){nav .wrap>div:last-child{display:none}}
+@media(max-width:359px){nav .wrap>div:last-child{display:none}}
 section{padding:72px 0;border-bottom:1px solid var(--line)}
 h1{font-size:clamp(28px,5.5vw,44px);line-height:1.3;letter-spacing:-.02em}
 h2{font-size:24px;margin-bottom:8px;letter-spacing:-.01em}
@@ -68,8 +67,6 @@ ul.plain{color:var(--sub);font-size:14.5px;padding-left:18px}
 footer{padding:36px 0;color:var(--sub);font-size:13px;text-align:center}
 
 /* ---------- 첫 화면 요약 ---------- */
-.hero .tools{margin-top:16px;line-height:1.8;max-width:820px}
-.hero .tools b{color:var(--text);margin-right:6px}
 
 /* ---------- 복사 알림 ---------- */
 .toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,16px);background:#1d1d1f;color:#fff;font-size:13.5px;padding:10px 18px;border-radius:99px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:30;box-shadow:0 6px 20px rgba(0,0,0,.25)}
@@ -87,15 +84,9 @@ footer{padding:36px 0;color:var(--sub);font-size:13px;text-align:center}
 .badge{font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--accent);background:var(--soft);padding:1px 8px;border-radius:99px}
 
 /* ---------- 따라다니는 프로젝트 전환 줄 ---------- */
-.ptabbar{position:sticky;top:56px;z-index:4;display:flex;gap:6px;margin-top:28px;padding:8px 0;background:color-mix(in srgb,var(--bg) 97%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
-.ptabbar a{flex:0 0 auto;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--sub);font-size:14px;font-weight:600;line-height:1.4;border:1px solid transparent;white-space:nowrap}
-.ptabbar a small{display:block;font-size:12px;font-weight:400}
-.ptabbar a:hover{color:var(--text)}
-.ptabbar a.sel{color:var(--accent);background:var(--soft);border-color:var(--accent)}
 
 /* ---------- 프로젝트 상세 ---------- */
 .proj{padding-top:64px;margin-top:64px;border-top:1px solid var(--line)}
-.proj{scroll-margin-top:124px}
 .tabs-on .proj{display:none;margin-top:0;padding-top:28px;border-top:0}
 .tabs-on .proj.active{display:block}
 .proj-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
@@ -117,7 +108,6 @@ footer{padding:36px 0;color:var(--sub);font-size:13px;text-align:center}
 /* ---------- 정보 칸 상단 대표 이미지 ---------- */
 .info .capsule{margin:-20px -20px 16px;overflow:hidden;border-radius:12px 12px 0 0;background:#16161a}
 .info .capsule img{width:100%;height:auto;display:block;cursor:zoom-in}
-.info .capsule figcaption{background:var(--card);color:var(--sub);font-size:11.5px;padding:6px 20px;margin:0;border-bottom:1px solid var(--line)}
 
 /* ---------- 접이식 상세 ---------- */
 
@@ -147,7 +137,6 @@ footer{padding:36px 0;color:var(--sub);font-size:13px;text-align:center}
 @media(max-width:560px){
 #projects>.wrap{display:flex;flex-direction:column}
 #projects>.wrap>h2{order:-3}
-#projects>.wrap>.ptabbar{order:-1;margin-top:0}
 .stage{aspect-ratio:4/3}
 .stage.two,.stage.three{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .stage.two::-webkit-scrollbar,.stage.three::-webkit-scrollbar{display:none}
@@ -218,12 +207,8 @@ footer{padding:36px 0;color:var(--sub);font-size:13px;text-align:center}
 .item .body>p:first-child>b:only-child{font-size:16px;font-weight:600;line-height:1.6}
 /* B 첫인상: 이름·역할 칩·버튼, 첫 화면 압축 */
 .hero{padding:56px 0 36px}
-.hero p.hello{display:flex;align-items:baseline;gap:12px;margin:0;color:var(--text);max-width:none}
-.hero .hello b{font-size:17px}
-.hero .hello span{color:var(--accent);font-weight:600;font-size:13px;letter-spacing:.06em}
 .hero h1{margin-top:14px}
 .hero p{margin-top:14px}
-.hero .tools{margin-top:16px}
 #projects{padding-top:44px}
 #projects h2{margin-bottom:4px}
 @media(max-width:560px){.hero{padding:40px 0 28px}}
@@ -240,28 +225,21 @@ footer{padding:36px 0;color:var(--sub);font-size:13px;text-align:center}
 #projects{padding-top:32px}
 /* B4 첫 화면 어두운 머리글 */
 .hero{background:#0f1226;border-bottom-color:#0f1226}
-.hero h1,.hero .hello b,.hero .tools b{color:#fff}
+.hero h1{color:#fff}
 .hero p{color:#b9bfd6}
-.hero .hello span{color:#8fa6ff}
 @media (prefers-color-scheme:dark){.hero{background:#0c0f24;border-bottom-color:#232a55}}
 /* 세부 점검: 모바일 글자 크기, 터치 영역, 이미지 여백 */
 @media(max-width:700px){
-.figs figcaption,.spec th,.item .scope>b:first-child,.info .capsule figcaption,.tag,h2 small,.sec-title small{font-size:13px}
+.figs figcaption,.spec th,.item .scope>b:first-child,.tag,h2 small,.sec-title small{font-size:13px}
 .item p.lab>b:first-child{font-size:13px}
-.badge,.stage .lbl,.ptabbar a small,.figs figure::after,.stage.two::after,.stage.three::after{font-size:12px}
+.badge,.stage .lbl,.figs figure::after,.stage.two::after,.stage.three::after{font-size:12px}
 .thumbs span{font-size:11.5px}
 .spec td small{font-size:12px}
 .figs.four:not(.one) img{aspect-ratio:16/10}
-nav a.mail{display:inline-block;padding:11px 0;margin:-11px 0}
 nav a{padding:6px 0}
 footer a.copy-mail{display:inline-block;padding:11px 6px}
 }
 /* 프로젝트 탭: 작은 대표 이미지 + 제목 + 한 줄 소개 (카드 영역 대체) */
-.ptabbar a{display:flex;align-items:center;gap:10px;padding:4px 14px 4px 4px}
-.ptabbar a img{width:80px;height:45px;object-fit:cover;border-radius:6px;display:block;flex:0 0 auto;background:#16161a}
-.ptabbar a>span{display:block}
-.proj{scroll-margin-top:140px}
-@media(max-width:700px){.ptabbar a{gap:8px;padding:4px 10px 4px 4px}.ptabbar a img{width:56px;height:32px;border-radius:5px}.proj{scroll-margin-top:124px}}
 /* 채보 밀도 막대 그래프 */
 .dens{margin:4px 0 18px;padding:12px 16px 6px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
 .dens-head{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin-bottom:6px;font-size:12.5px;color:var(--sub)}
@@ -284,6 +262,15 @@ footer a.copy-mail{display:inline-block;padding:11px 6px}
 .figs:not(.one):not(.four)::-webkit-scrollbar{display:none}
 .figs:not(.one):not(.four) figure{flex:0 0 80%;min-width:0;scroll-snap-align:start}
 }
+/* 목업과 구현 화면을 화면별로 짝지어 비교 */
+.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:6px 0 18px}
+.cmp .pair{border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--card)}
+.cmp .pair>b{display:block;font-size:13.5px;margin-bottom:8px}
+.cmp .pr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.cmp figure{margin:0}
+.cmp img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:contain;background:var(--imgbg);border:1px solid var(--line);border-radius:6px;cursor:zoom-in}
+.cmp figcaption{font-size:12px;color:var(--sub);margin-top:4px;line-height:1.45}
+@media(max-width:700px){.cmp{grid-template-columns:minmax(0,1fr)}}
 /* 들어보기 링크를 재생 버튼 모양으로 */
 ul.plain.listen{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 6px}
 ul.plain.listen li{margin:0;padding:0}
@@ -312,7 +299,7 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 }
 @media(min-width:1340px){
 .toc{position:absolute;top:28px;bottom:0;left:-172px;width:148px;margin:0}
-.toc-in{position:sticky;top:150px;display:block;max-height:calc(100vh - 172px);overflow-y:auto;scrollbar-width:thin}
+.toc-in{position:sticky;top:80px;display:block;max-height:calc(100vh - 102px);overflow-y:auto;scrollbar-width:thin}
 .toc-lb{display:block;margin:0 0 6px}
 .toc-h{display:block;margin:14px 0 4px;font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--text)}
 .toc-g{display:block;margin:8px 0 2px;font-size:11.5px;color:var(--sub)}
@@ -320,76 +307,145 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 .toc a:hover,.toc a:focus-visible{border-left-color:var(--accent)}
 .toc a.cur{border-left-color:var(--accent);background:none;font-weight:600}
 }
-.item[id]{scroll-margin-top:150px}
-@media(max-width:700px){.item[id]{scroll-margin-top:136px}}
+.item[id]{scroll-margin-top:72px}
+/* 홈 목록과 상세 화면 */
+.plist{display:grid;gap:8px;margin-top:18px}
+.prow{display:grid;grid-template-columns:280px minmax(0,1fr) 160px;column-gap:18px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--text);word-break:keep-all}
+.prow:hover,.prow:focus-visible{border-color:var(--accent)}
+.prow img{width:280px;height:132px;object-fit:cover;display:block}
+.ptitle{display:flex;flex-direction:column;padding:14px 0 12px}
+.prow h3{margin:0;font-size:18px;line-height:1.2}
+.ptitle p{margin:4px 0 0;font-size:13px;line-height:1.6;color:var(--sub)}
+.ptitle p.pwhen{margin-top:auto;display:flex;flex-wrap:wrap;column-gap:16px}
+.pduty{background:var(--soft);margin:8px 8px 8px 0;border-radius:8px;padding:6px 14px;font-size:13px;line-height:1.5}
+.pduty b{display:block;font-size:12px;color:var(--sub);margin-bottom:2px}
+.pduty ul{list-style:none;padding:0}
+@media(max-width:760px){.prow{grid-template-columns:minmax(0,1fr)}.prow img{width:100%;height:auto;aspect-ratio:280/132}.ptitle{padding:10px 14px}.ptitle p.pwhen{margin-top:8px}.pduty{margin:0;border-radius:0;padding:10px 14px 12px}}
+.pback,.pfoot{display:none}
+.tabs-on .pback{display:inline-block;margin-bottom:12px;padding:4px 0;font-size:14px;text-decoration:none}
+.tabs-on .pfoot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pfoot a{padding:6px 0;text-decoration:none}
+.detail .hero,.detail #projects>.wrap>h2,.detail .plist,.detail .reviews{display:none}
+.detail #projects{padding-top:20px}
+.detail .tabs-on .proj,.detail .proj{padding-top:0}
+.tabs-on .proj{scroll-margin-top:120px}
+/* 게임 분석 글 목록 */
+.reviews{margin-top:48px;scroll-margin-top:76px}
+#projects{scroll-margin-top:56px}
+.rlist{list-style:none;padding:0;margin-top:12px;border-top:1px solid var(--line)}
+.rlist li{border-bottom:1px solid var(--line)}
+.rlist a{display:grid;grid-template-columns:140px minmax(0,1fr) auto;gap:4px 18px;align-items:baseline;padding:12px 4px;text-decoration:none;color:var(--text);font-size:14px;word-break:keep-all}
+.rlist a:hover,.rlist a:focus-visible{background:var(--soft)}
+.rlist a:hover b{color:var(--accent)}
+.rlist span{color:var(--sub)}
+.rlist time{color:var(--sub);font-size:13px}
+@media(max-width:760px){.rlist a{grid-template-columns:minmax(0,1fr) auto}.rlist span{grid-column:1/-1;grid-row:2}}
+/* 상단 바: 첫 화면과 같은 남색 */
+nav{background:#0f1226;border-bottom-color:#0f1226;backdrop-filter:none}
+nav b{color:#fff}
+nav a{color:#b9bfd6}
+nav a:hover,nav a:focus-visible{color:#fff}
+@media (prefers-color-scheme:dark){nav{background:#0c0f24}}
+/* 상단 바에 이름을 두고, 홈에서는 조금 내려온 자리에서 시작해 스크롤하면 위에 붙음 */
+.topgap{height:22px;background:#0f1226}
+.detail .topgap{display:none}
+nav .who a.home{display:flex;align-items:baseline;gap:10px;margin:0;color:#fff;white-space:nowrap}
+nav .who .home b{font-size:17px}
+nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:.06em}
+.hero{padding-top:34px}
+.hero h1{margin-top:0}
+.hero .hmail{margin-top:12px;font-size:14px}
+.hero .hmail a{color:#8fa6ff;text-decoration:none}
+.hero .hmail a:hover,.hero .hmail a:focus-visible{text-decoration:underline}
+@media(min-width:900px){.hero-r{padding-top:8px}}
+@media(max-width:560px){.hero{padding-top:20px}.topgap{height:12px}nav .who a.home{gap:7px}nav .wrap>div:last-child a{margin-left:12px}}
+@media (prefers-color-scheme:dark){.topgap{background:#0c0f24}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><div class="who"><b>박원균</b><a class="mail copy-mail" href="mailto:nuyknow@gmail.com" title="누르면 주소가 복사됩니다">nuyknow@gmail.com</a></div><div><a href="#projects">프로젝트 경험</a></div></div></nav>
+<div class="topgap"></div>
+<nav><div class="wrap"><div class="who"><a class="home" href="#"><b>박원균</b><span>GAME DESIGNER</span></a></div><div><a href="#projects">프로젝트</a><a href="#reviews">게임 분석</a></div></div></nav>
 
 <section class="hero"><div class="wrap">
 <div class="hero-l">
-<p class="hello"><b>박원균</b><span>GAME DESIGNER</span></p>
 <h1>공간과 규칙, 화면으로<br>플레이어의 경험을 설계합니다.</h1>
 </div>
 <div class="hero-r">
 <p>레벨 디자인, 시스템 설계, UI/UX 기획을 맡았고, 사운드도 직접 만들었습니다.</p>
-<p class="meta tools"><b>AI 활용</b> AI로 초안을 만들거나 구현했고, 일부 기준은 AI와 논의해 정했습니다. 최종 확정은 직접 했고, 부분별 구분은 각 프로젝트의 '범위'에 적었습니다.</p>
+<p class="hmail"><a class="mail copy-mail" href="mailto:nuyknow@gmail.com" title="누르면 주소가 복사됩니다">nuyknow@gmail.com</a></p>
 </div>
 </div></section>
 
 <section id="projects"><div class="wrap">
-<h2><small>PROJECTS</small>프로젝트 경험</h2>
-<div class="ptabbar" role="tablist" aria-label="프로젝트 전환">
-<a role="tab" href="#thieflings" data-tab="thieflings"><img src="images/game/ingame_medium.jpg" width="1280" height="720" alt=""><span>야옹이는 못말려<small>고양이와 수위의 술래잡기</small></span></a>
-<a role="tab" href="#chess" data-tab="chess"><img src="images/chess/stage_x-x.png" width="1280" height="720" alt=""><span>Clown to Crown<small>솔로 체스 퍼즐</small></span></a>
-<a role="tab" href="#axis7" data-tab="axis7"><img src="images/axis7/songlist.jpg" width="1280" height="720" alt=""><span>AXIS7<small>7레인 리듬 액션</small></span></a>
+<h2>프로젝트</h2>
+<div class="plist">
+<a class="prow" href="#thieflings"><img src="images/game/home_thieflings.jpg" width="840" height="396" alt="야옹이는 못말려 대표 이미지">
+<div class="ptitle"><h3>야옹이는 못말려</h3><p>고양이와 수위의 술래잡기</p><p class="pwhen"><span>2026.09 ~ 11 (약 9주)</span><span>4인 (팀 도둑들)</span></p></div>
+<div class="pduty"><b>담당</b><ul><li>레벨 디자인</li><li>탈출 퍼즐 설계</li><li>BGM</li></ul></div></a>
+<a class="prow" href="#chess"><img src="images/chess/home_chess.jpg" width="840" height="396" alt="Clown to Crown 대표 이미지">
+<div class="ptitle"><h3>Clown to Crown</h3><p>솔로 체스 퍼즐</p><p class="pwhen"><span>2026.09 (9일)</span><span>1인</span></p></div>
+<div class="pduty"><b>담당</b><ul><li>시스템 설계</li><li>레벨 디자인</li></ul></div></a>
+<a class="prow" href="#axis7"><img src="images/axis7/home_axis7.jpg" width="840" height="396" alt="AXIS7 대표 이미지">
+<div class="ptitle"><h3>AXIS7</h3><p>7레인 리듬 액션</p><p class="pwhen"><span>2026.07 ~ 08 (3주)</span><span>2인 (팀 7emp0)</span></p></div>
+<div class="pduty"><b>담당</b><ul><li>UI/UX 기획</li><li>채보 제작</li><li>사운드</li><li>로고·커버 아트</li></ul></div></a>
+</div>
+
+<div class="reviews" id="reviews">
+<h2>게임 분석</h2>
+<ul class="rlist">
+<li><a href="https://blog.naver.com/nuyknow/224460262793" target="_blank" rel="noopener"><b>Big Walk</b><span>소개 영상의 장면 구성과 순서가 전달하는 플레이 경험</span><time>2026.10</time></a></li>
+<li><a href="https://blog.naver.com/nuyknow/224436622637" target="_blank" rel="noopener"><b>낚시 방법</b><span>낚시와 전투로 나뉜 '잡기'가 솔로·멀티플레이에서 주는 경험</span><time>2026.10</time></a></li>
+<li><a href="https://blog.naver.com/nuyknow/224409104348" target="_blank" rel="noopener"><b>Cinderia</b><span>캐릭터의 전투 방식과 전투 방 구조에 따른 전투 경험</span><time>2026.09</time></a></li>
+<li><a href="https://blog.naver.com/nuyknow/224393750624" target="_blank" rel="noopener"><b>쿠키런: 크럼블</b><span>초기 스테이지(1-1~1-5)가 신규 유저의 적응을 유도하는 방식</span><time>2026.08</time></a></li>
+</ul>
 </div>
 
 <!-- ================= 야옹이는 못말려 ================= -->
 <article class="proj" id="thieflings">
+<a class="pback" href="#projects">← 목록으로</a>
 <div class="proj-head"><h2>야옹이는 못말려 <span style="font-size:15px;font-weight:400;color:var(--sub)">고양이와 수위의 술래잡기</span></h2><span class="badge">TEAM</span></div>
 <div class="proj-top">
 <div class="gal" tabindex="0" aria-label="야옹이는 못말려 이미지 갤러리">
 <button class="arrow prev" type="button" aria-label="이전">‹</button>
 <button class="arrow next" type="button" aria-label="다음">›</button>
 <div class="slides">
-<div class="slide" data-label="소형 인게임" data-thumb="images/game/ingame_small.jpg"><div class="stage"><figure><span class="lbl">인게임 화면</span><img src="images/game/ingame_small.jpg" width="1280" height="720" alt="소형 맵 인게임 화면" loading="lazy"></figure></div><p class="cap"><b>소형 맵 · 인게임</b> — 1F의 책상과 책장이 놓인 방입니다. 가구 윗면에 전리품을 두는 규칙을 적용했습니다.</p></div>
-<div class="slide" data-label="소형 1F" data-thumb="images/game/small_1f.png"><div class="stage "><figure><span class="lbl">구현 결과</span><img src="images/game/small_1f.png" width="1162" height="1184" alt="소형 맵 1층 구현 평면도" loading="lazy"></figure></div><p class="cap"><b>소형 맵 · 1F</b> — 구현 평면도입니다. 방 배치와 크기가 Figma 시안과 일치합니다.</p></div>
-<div class="slide" data-label="소형 2F" data-thumb="images/game/small_2f.png"><div class="stage "><figure><span class="lbl">구현 결과</span><img src="images/game/small_2f.png" width="1162" height="1184" alt="소형 맵 2층 구현 평면도" loading="lazy"></figure></div><p class="cap"><b>소형 맵 · 2F</b> — 구현 평면도입니다. 1F와 합쳐 복층 구조를 이룹니다.</p></div>
-<div class="slide" data-label="중형 인게임" data-thumb="images/game/ingame_medium.jpg"><div class="stage"><figure><span class="lbl">인게임 화면</span><img src="images/game/ingame_medium.jpg" width="1280" height="720" alt="중형 맵 인게임 화면" loading="lazy"></figure></div><p class="cap"><b>중형 맵 · 인게임</b> — 2F 난간에서 1F 중앙 홀을 내려다본 장면입니다. 층 사이가 트여 있어 위아래로 서로 보이는 구조입니다.</p></div>
-<div class="slide" data-label="중형 B1" data-thumb="images/game/medium_b1.jpg"><div class="stage "><figure><span class="lbl">구현 결과</span><img src="images/game/medium_b1.jpg" width="1600" height="640" alt="중형 맵 지하 구현 평면도" loading="lazy"></figure></div><p class="cap"><b>중형 맵 · B1</b> — 지하층 구현 평면도입니다. 전리품 슬롯 32개.</p></div>
-<div class="slide" data-label="중형 1F" data-thumb="images/game/medium_1f.jpg"><div class="stage "><figure><span class="lbl">구현 결과</span><img src="images/game/medium_1f.jpg" width="1600" height="640" alt="중형 맵 1층 구현 평면도" loading="lazy"></figure></div><p class="cap"><b>중형 맵 · 1F</b> — 구현 평면도(탑뷰)입니다. 전리품 슬롯 28개.</p></div>
-<div class="slide" data-label="중형 2F" data-thumb="images/game/medium_2f.jpg"><div class="stage "><figure><span class="lbl">구현 결과</span><img src="images/game/medium_2f.jpg" width="1600" height="640" alt="중형 맵 2층 구현 평면도" loading="lazy"></figure></div><p class="cap"><b>중형 맵 · 2F</b> — 구현 평면도입니다. 전리품 슬롯 30개.</p></div>
-<div class="slide" data-label="마트 인게임" data-thumb="images/game/ingame_large.jpg"><div class="stage two wide"><figure><span class="lbl">선반 통로</span><img src="images/game/ingame_large.jpg" width="1280" height="720" alt="마트 맵 선반 통로 인게임 화면" loading="lazy"></figure><figure><span class="lbl">창고 구역</span><img src="images/game/ingame_large2.jpg" width="1280" height="720" alt="마트 맵 창고 구역 인게임 화면" loading="lazy"></figure></div><p class="cap"><b>마트 맵 · 인게임</b> — 왼쪽은 ALCOHOL, GENERAL 구역 표지판이 걸린 선반 통로, 오른쪽은 철제 선반과 상자, 팔레트가 있는 창고 구역입니다. 구역마다 시야와 동선의 성격이 다르도록 설계했습니다.</p></div>
-<div class="slide" data-label="퍼즐 실제 화면" data-thumb="images/game/puzzle_a_crop.jpg"><div class="stage three c24"><figure><span class="lbl">A · 어려움 4×4</span><img src="images/game/puzzle_a_crop.jpg" width="540" height="668" alt="탈출 퍼즐 A 어려움 실제 화면" loading="lazy"></figure><figure><span class="lbl">B · 쉬움 3×3</span><img src="images/game/puzzle_b_crop.jpg" width="540" height="668" alt="탈출 퍼즐 B 쉬움 실제 화면" loading="lazy"></figure><figure><span class="lbl">C · 쉬움 3×3</span><img src="images/game/puzzle_c_crop.jpg" width="540" height="668" alt="탈출 퍼즐 C 쉬움 실제 화면" loading="lazy"></figure></div><p class="cap"><b>탈출 퍼즐 실제 화면</b> — 타일을 클릭하면 시계방향으로 90° 회전합니다. A·B는 입구(초록)와 출구(빨강)를 잇고 이어진 길이 주황색으로 표시되며, C는 레이저가 출구에 닿게 합니다. 공통 틀과 외형은 팀원 작업입니다.</p></div>
-<div class="slide" data-label="결과 창" data-thumb="images/game/result_final.jpg"><div class="stage two wide"><figure><span class="lbl">경기 결과 · 최종</span><img src="images/game/result_final.jpg" width="1280" height="720" alt="최종 결과 창" loading="lazy"></figure><figure><span class="lbl">상세 기록 · 최종</span><img src="images/game/result_detail.jpg" width="1280" height="720" alt="최종 상세 기록 팝업" loading="lazy"></figure></div><p class="cap"><b>결과 창 (최종 화면)</b> — 승패와 내 점수, MVP를 보여 주고, '상세 기록'에서 야옹이와 수위의 항목별 기록을 확인합니다. 초기 시안에서 방향이 바뀌며 구성이 달라졌고, 외형 스킨은 팀원이 입혔습니다.</p></div>
+<div class="slide" data-label="소형 인게임" data-thumb="images/game/ingame_small.jpg"><div class="stage"><figure><span class="lbl">인게임 화면</span><img src="images/game/ingame_small.jpg" width="1280" height="720" alt="소형 맵 인게임 화면" loading="lazy"></figure></div><p class="cap"><b>소형 맵 인게임</b> — 1F의 책상과 책장이 놓인 방입니다. 가구 윗면에 전리품을 두는 규칙을 적용했습니다.</p></div>
+<div class="slide" data-label="소형 1F" data-thumb="images/game/small_1f.png"><div class="stage "><figure><span class="lbl">구현 결과</span><img src="images/game/small_1f.png" width="1162" height="1184" alt="소형 맵 1층 구현 평면도" loading="lazy"></figure></div><p class="cap"><b>소형 맵 1F</b> — 구현 평면도입니다. 방 배치와 크기가 Figma 시안과 일치합니다.</p></div>
+<div class="slide" data-label="소형 2F" data-thumb="images/game/small_2f.png"><div class="stage "><figure><span class="lbl">구현 결과</span><img src="images/game/small_2f.png" width="1162" height="1184" alt="소형 맵 2층 구현 평면도" loading="lazy"></figure></div><p class="cap"><b>소형 맵 2F</b> — 구현 평면도입니다. 1F와 합쳐 복층 구조를 이룹니다.</p></div>
+<div class="slide" data-label="중형 인게임" data-thumb="images/game/ingame_medium.jpg"><div class="stage"><figure><span class="lbl">인게임 화면</span><img src="images/game/ingame_medium.jpg" width="1280" height="720" alt="중형 맵 인게임 화면" loading="lazy"></figure></div><p class="cap"><b>중형 맵 인게임</b> — 2F 난간에서 1F 중앙 홀을 내려다본 장면입니다. 층 사이가 트여 있어 위아래로 서로 보이는 구조입니다.</p></div>
+<div class="slide" data-label="중형 B1" data-thumb="images/game/medium_b1.jpg"><div class="stage "><figure><span class="lbl">구현 결과</span><img src="images/game/medium_b1.jpg" width="1600" height="640" alt="중형 맵 지하 구현 평면도" loading="lazy"></figure></div><p class="cap"><b>중형 맵 B1</b> — 지하층 구현 평면도입니다. 전리품 슬롯 32개.</p></div>
+<div class="slide" data-label="중형 1F" data-thumb="images/game/medium_1f.jpg"><div class="stage "><figure><span class="lbl">구현 결과</span><img src="images/game/medium_1f.jpg" width="1600" height="640" alt="중형 맵 1층 구현 평면도" loading="lazy"></figure></div><p class="cap"><b>중형 맵 1F</b> — 구현 평면도(탑뷰)입니다. 전리품 슬롯 28개.</p></div>
+<div class="slide" data-label="중형 2F" data-thumb="images/game/medium_2f.jpg"><div class="stage "><figure><span class="lbl">구현 결과</span><img src="images/game/medium_2f.jpg" width="1600" height="640" alt="중형 맵 2층 구현 평면도" loading="lazy"></figure></div><p class="cap"><b>중형 맵 2F</b> — 구현 평면도입니다. 전리품 슬롯 30개.</p></div>
+<div class="slide" data-label="마트 인게임" data-thumb="images/game/ingame_large.jpg"><div class="stage two wide"><figure><span class="lbl">선반 통로</span><img src="images/game/ingame_large.jpg" width="1280" height="720" alt="마트 맵 선반 통로 인게임 화면" loading="lazy"></figure><figure><span class="lbl">창고 구역</span><img src="images/game/ingame_large2.jpg" width="1280" height="720" alt="마트 맵 창고 구역 인게임 화면" loading="lazy"></figure></div><p class="cap"><b>마트 맵 인게임</b> — 왼쪽은 ALCOHOL, GENERAL 구역 표지판이 걸린 선반 통로, 오른쪽은 철제 선반과 상자, 팔레트가 있는 창고 구역입니다. 구역마다 시야와 동선의 성격이 다르도록 설계했습니다.</p></div>
+<div class="slide" data-label="퍼즐 실제 화면" data-thumb="images/game/puzzle_a_crop.jpg"><div class="stage three c24"><figure><span class="lbl">A 어려움 4×4</span><img src="images/game/puzzle_a_crop.jpg" width="540" height="668" alt="탈출 퍼즐 A 어려움 실제 화면" loading="lazy"></figure><figure><span class="lbl">B 쉬움 3×3</span><img src="images/game/puzzle_b_crop.jpg" width="540" height="668" alt="탈출 퍼즐 B 쉬움 실제 화면" loading="lazy"></figure><figure><span class="lbl">C 쉬움 3×3</span><img src="images/game/puzzle_c_crop.jpg" width="540" height="668" alt="탈출 퍼즐 C 쉬움 실제 화면" loading="lazy"></figure></div><p class="cap"><b>탈출 퍼즐 실제 화면</b> — 타일을 클릭하면 시계방향으로 90° 회전합니다. A·B는 입구(초록)와 출구(빨강)를 잇고 이어진 길이 주황색으로 표시되며, C는 레이저가 출구에 닿게 합니다. 공통 틀과 외형은 팀원 작업입니다.</p></div>
+<div class="slide" data-label="결과 창" data-thumb="images/game/result_final.jpg"><div class="stage two wide"><figure><span class="lbl">경기 결과(최종)</span><img src="images/game/result_final.jpg" width="1280" height="720" alt="최종 결과 창" loading="lazy"></figure><figure><span class="lbl">상세 기록(최종)</span><img src="images/game/result_detail.jpg" width="1280" height="720" alt="최종 상세 기록 팝업" loading="lazy"></figure></div><p class="cap"><b>결과 창 (최종 화면)</b> — 승패와 내 점수, MVP를 보여 주고, '상세 기록'에서 야옹이와 수위의 항목별 기록을 확인합니다. 초기 시안에서 방향이 바뀌며 구성이 달라졌고, 외형 스킨은 팀원이 입혔습니다.</p></div>
 <div class="slide" data-label="감옥 방" data-thumb="images/game/prison.jpg"><div class="stage "><figure><span class="lbl">인게임 화면</span><img src="images/game/prison.jpg" width="1280" height="720" alt="감옥 방 수감 중 화면" loading="lazy"></figure></div><p class="cap"><b>감옥 방 (수감 중)</b> — 침대와 창살, 탈출 퍼즐 패널이 있는 감옥 방입니다. 퍼즐 패널에 다가가 마우스 왼쪽 버튼으로 탈출합니다. 초기 버전은 직접 제작했고, 이후 팀원이 통합·보정했습니다.</p></div>
 </div>
 <div class="thumbs"></div>
 </div>
 <aside class="info">
-<figure class="capsule"><img src="images/game/title_capsule.jpg" width="960" height="540" alt="야옹이는 못말려 타이틀 화면" loading="lazy"><figcaption>타이틀 화면 · 타이틀 아트는 팀원 작업</figcaption></figure>
+<figure class="capsule"><img src="images/game/title_capsule.jpg" width="960" height="540" alt="야옹이는 못말려 타이틀 이미지" loading="lazy"></figure>
 <p class="desc">수위 1명이 고양이 도둑 1~3명을 쫓는 1인칭 비대칭 멀티플레이 게임입니다.</p>
 <dl>
 <dt>기간</dt><dd>2026.09 ~ 11 (약 9주)</dd>
 <dt>인원</dt><dd>4인 (팀 도둑들)</dd>
-<dt>담당</dt><dd>레벨 디자인 · 탈출 퍼즐 설계 · BGM</dd>
-<dt>사용 도구</dt><dd>Figma · Unity · BandLab · Git/GitHub · Claude Code(AI)</dd>
+<dt>담당</dt><dd>레벨 디자인, 탈출 퍼즐 설계, BGM</dd>
+<dt>사용 도구</dt><dd>Figma, Unity, BandLab, Git/GitHub, Claude Code(AI)</dd>
+<dt>결과</dt><dd>설계한 소형·중형·마트 세 맵이 최종 게임에 수록되었습니다.</dd>
 </dl>
 </aside>
 </div>
 
 <div class="proj-body">
-<h3 class="sec-title first"><small>MY WORK</small>내가 한 일</h3>
+<h3 class="sec-title first"><small>MY WORK</small>담당 작업</h3>
 <h4 class="grp">맵 설계</h4>
 <p class="meta" style="margin:0 0 6px">Figma 시안에서 구현까지 소형·중형·대형(마트) 세 맵을 설계·제작했습니다.</p>
 <div class="items">
 <div class="item" id="m-small"><h4>소형 맵</h4><div class="body">
 <p><b>문 없이 구성한 2층 구조의 맵입니다.</b></p>
 <div class="figs two">
-<figure><img src="images/figma/small_1f.png" width="1400" height="1400" alt="소형 맵 1층 Figma 시안" loading="lazy"><figcaption><b>Figma 시안 · 1F</b> 스폰 위치, 수감실 자리(초기 설계), 계단, 전리품 등급을 표시했습니다.</figcaption></figure>
-<figure><img src="images/figma/small_2f.png" width="1000" height="1000" alt="소형 맵 2층 Figma 시안" loading="lazy"><figcaption><b>Figma 시안 · 2F</b></figcaption></figure>
+<figure><img src="images/figma/small_1f.png" width="1400" height="1400" alt="소형 맵 1층 Figma 시안" loading="lazy"><figcaption><b>Figma 시안 1F</b> 스폰 위치, 수감실 자리(초기 설계), 계단, 전리품 등급을 표시했습니다.</figcaption></figure>
+<figure><img src="images/figma/small_2f.png" width="1000" height="1000" alt="소형 맵 2층 Figma 시안" loading="lazy"><figcaption><b>Figma 시안 2F</b></figcaption></figure>
 </div>
 <p class="lab why"><b>의도</b> 이동 조작 자체를 바탕으로, 순간적이고 빠른 움직임으로 상대를 따돌리거나 추격하는 <b>전술적인 플레이</b>를 기대했습니다.</p>
 <ul class="plain kv" style="--kw:8.4em">
@@ -408,13 +464,13 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 <li>전리품 슬롯 60개 모두 높이 1.25m 이하이고, 슬롯마다 서 있을 자리를 0.5㎡ 이상 확보함</li>
 </ul>
 <div class="figs two">
-<figure><img src="images/game/m2_pass_1f.png" width="900" height="971" alt="소형 맵 1층 통로 폭 분석 도면" loading="lazy"><figcaption><b>통로 폭 분석 · 1F</b> 틈 0.86m를 기준으로 막힌 곳, 빠듯한 곳, 한 명 통과, 여유 있는 곳을 색으로 나눴습니다.</figcaption></figure>
-<figure><img src="images/game/m2_loot_1f.png" width="900" height="964" alt="소형 맵 1층 전리품 슬롯 분포 도면" loading="lazy"><figcaption><b>전리품 슬롯 분포 · 1F</b> 슬롯에서 해제 지점까지 걸어서 걸리는 시간을 색으로 보여 줍니다.</figcaption></figure>
+<figure><img src="images/game/m2_pass_1f.png" width="900" height="971" alt="소형 맵 1층 통로 폭 분석 도면" loading="lazy"><figcaption><b>통로 폭 분석 1F</b> 틈 0.86m를 기준으로 막힌 곳, 빠듯한 곳, 한 명 통과, 여유 있는 곳을 색으로 나눴습니다.</figcaption></figure>
+<figure><img src="images/game/m2_loot_1f.png" width="900" height="964" alt="소형 맵 1층 전리품 슬롯 분포 도면" loading="lazy"><figcaption><b>전리품 슬롯 분포 1F</b> 슬롯에서 해제 지점까지 걸어서 걸리는 시간을 색으로 보여 줍니다.</figcaption></figure>
 </div>
 <p class="scope"><b>범위</b> <b>직접</b> Figma 시안, 구역 컨셉, 방·복도 규격, 도면 확인과 조정. <b>AI 활용</b> 슬롯 배치 설계 논의, 배치·검증 도구와 씬 빌더 구현, 분석 도면 생성.</p>
 </div></div>
 <div class="item" id="m-medium"><h4>중형 맵</h4><div class="body">
-<p><b>3층(B1/1F/2F) 고정 배치</b></p>
+<p><b>B1·1F·2F 세 층을 고정 배치로 구성했습니다.</b></p>
 <ul class="plain kv" style="--kw:6.4em">
 <li><b>방 규격</b><span>한 변 8m, 다른 변 6~12m의 7종으로 정함. 최종 게임에서는 그중 5종(회전 포함)을 사용했고, 방은 43개(B1 16 · 1F 13 · 2F 14)</span></li>
 <li><b>문</b><span>모든 방에 문이 있음</span></li>
@@ -422,8 +478,8 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 </ul>
 <div class="figs">
 <figure><img src="images/game/room_sizes_medium.png" width="773" height="710" alt="중형 맵 방 규격 7종" loading="lazy"><figcaption><b>방 규격 7종</b> 숫자는 칸 수(1칸 = 0.5m)입니다. 최종 게임에는 이 중 5종을 썼습니다.</figcaption></figure>
-<figure><img src="images/figma/medium_1f.png" width="1400" height="603" alt="중형 맵 1층 Figma 시안" loading="lazy"><figcaption><b>Figma 시안 · 1F</b> 가구와 전리품 위치까지 배치했습니다.</figcaption></figure>
-<figure><img src="images/game/medium_slots_1f.png" width="1600" height="640" alt="중형 맵 1층 전리품 슬롯 위치 도면" loading="lazy"><figcaption><b>전리품 슬롯 · 1F</b> 0.5m 격자 위에 가구(갈색)와 전리품 슬롯(빨간 점)을 표시했습니다.</figcaption></figure>
+<figure><img src="images/figma/medium_1f.png" width="1400" height="603" alt="중형 맵 1층 Figma 시안" loading="lazy"><figcaption><b>Figma 시안 1F</b> 가구와 전리품 위치까지 배치했습니다.</figcaption></figure>
+<figure><img src="images/game/medium_slots_1f.png" width="1600" height="640" alt="중형 맵 1층 전리품 슬롯 위치 도면" loading="lazy"><figcaption><b>전리품 슬롯 1F</b> 0.5m 격자 위에 가구(갈색)와 전리품 슬롯(빨간 점)을 표시했습니다.</figcaption></figure>
 </div>
 <p class="lab why"><b>의도</b> 층마다 복도 구조를 다르게 구성했습니다.</p>
 <ul class="plain kv" style="--kw:4.4em">
@@ -463,7 +519,7 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 <li>직접 그린 평면도(구역 배치)에서 출발했습니다.</li>
 </ul>
 <div class="figs one">
-<figure><img src="images/game/mart_plan_v3_s.jpg" width="1600" height="1066" alt="마트 맵 구역 평면도" loading="lazy"><figcaption><b>구역 평면도</b> 직접 그렸고 242 × 162칸(1칸 = 0.5m)입니다. 평면도에는 수감실 3곳을 그렸습니다(초기 설계).</figcaption></figure>
+<figure><img src="images/game/mart_plan_v3_s.jpg" width="1319" height="892" alt="마트 맵 구역 평면도" loading="lazy"><figcaption><b>구역 평면도</b> 직접 그렸고 242 × 162칸(1칸 = 0.5m)입니다. 평면도에는 수감실 3곳을 그렸습니다(초기 설계).</figcaption></figure>
 </div>
 <p class="scope"><b>범위</b> <b>직접</b> 구역 평면도, 구역 구성. <b>AI 활용</b> 배치·검증 도구와 씬 빌더 구현.</p>
 </div></div>
@@ -489,20 +545,21 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 <li><b>전리품 높이</b><span>0.3~1.25m입니다. 바닥에는 두지 않았습니다. 위쪽은 야옹이가 서 있을 때 0.9m, 웅크리면 0.6m인 눈높이에서 닿는 범위를 기준으로 했고, 가구 오브젝트의 높이도 함께 고려했습니다.</span></li>
 <li><b>가구 윗면 위주</b><span>방 안의 전리품은 가구 윗면 위주로 두었습니다. 초기에는 바닥에도 두려 했으나, 바닥의 다른 소품과 구분하기 어렵다는 팀 내 의견을 받아 정했습니다.</span></li>
 </ul>
+<p class="lab"><b>배운 점</b> 맵의 공간을 구성하는 데 집중하다 보니 이벤트나 기능이 추가될 때마다 맵을 다시 손봐야 하는 일이 생겼습니다. 맵의 확장성이 부족했던 점이 아쉽습니다.</p>
 </div></div>
 </div>
-<h4 class="grp">퍼즐 · 사운드</h4>
+<h4 class="grp">퍼즐·사운드</h4>
 <div class="items">
 <div class="item" id="m-puzzle"><h4>탈출 퍼즐 3종</h4><div class="body">
 <p><b>감옥 탈출 퍼즐 A·B·C 3종을 직접 설계했습니다.</b></p>
 <ul class="plain kv" style="--kw:3.4em">
-<li><b>공통</b><span>세 퍼즐 모두 패널을 클릭해 돌려 입구와 출구를 잇는 같은 방식이고, 쉬움 3×3 · 어려움 4×4가 있습니다.</span></li>
+<li><b>공통</b><span>세 퍼즐 모두 패널을 클릭해 돌려 입구와 출구를 잇는 같은 방식이고, 쉬움 3×3, 어려움 4×4가 있습니다.</span></li>
 <li><b>A</b><span>십자·곡선 2종 타일로, 검은 길을 입구에서 출구까지 잇습니다.</span></li>
 <li><b>B</b><span>7종 타일로, 한 줄 길은 한 줄 길끼리, 두 줄 길은 두 줄 길끼리만 이어집니다. 한 타일 안에 두 종류가 함께 있기도 합니다.</span></li>
 <li><b>C</b><span>레이저를 꺾는 거울 칸과, 레이저가 곧게 지나가고 옆면은 막는 통로 칸, 2종 타일을 돌려 입구의 레이저를 출구까지 보냅니다.</span></li>
 </ul>
 <div class="figs two">
-<figure><img src="images/figma/escape_puzzle.png" width="428" height="700" alt="감옥 탈출 퍼즐 A·B·C 등장 예시(Figma 시안)" loading="lazy"><figcaption><b>퍼즐별 등장 예시</b> 쉬움 3×3, 어려움 4×4. C는 쉬움 예시만 보여 줍니다.</figcaption></figure>
+<figure><img src="images/figma/escape_puzzle.png" width="661" height="780" alt="감옥 탈출 퍼즐 A·B·C 등장 예시(Figma 시안)" loading="lazy"><figcaption><b>퍼즐별 등장 예시</b> 쉬움 3×3, 어려움 4×4</figcaption></figure>
 <figure><img src="images/figma/escape_tiles.png" width="1280" height="1152" alt="퍼즐별 타일 구성(Figma 시안)" loading="lazy" style="background:#fff"><figcaption><b>타일 구성</b> A 2종, B 7종, C 2종(거울 칸·통로 칸)</figcaption></figure>
 </div>
 <p class="lab why"><b>의도</b> 조작은 단순하고 일관되게 두고, 퍼즐마다 새로움을 느끼도록 했습니다. 같은 퍼즐이 반복되는 지루함과, 퍼즐을 풀지 못해 플레이가 멈추는 상황을 막으려 했습니다.</p>
@@ -528,7 +585,7 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 <div class="item"><h4>결과 창과 라운드 HUD</h4><div class="body">
 <p><b>결과 창과 라운드 HUD의 와이어프레임을 Figma에서 그렸습니다.</b></p>
 <ul class="plain kv" style="--kw:7.4em">
-<li><b>결과 창</b><span>종료 발표 · 승패 · 점수표 · 개인 결과</span></li>
+<li><b>결과 창</b><span>종료 발표, 승패, 점수표, 개인 결과</span></li>
 <li><b>라운드 HUD</b><span>남은 시간, 역할·관문 안내, 위험 표시</span></li>
 </ul>
 <div class="figs two">
@@ -538,7 +595,7 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 <p class="lab why"><b>의도</b> PvP에서 가장 중요한 것은 승패라고 보고, 결과 창은 플레이어 본인의 결과를 먼저 보여 주도록 구상했습니다. 승패, 개인 점수, MVP 여부 순으로 이어지도록 했습니다.</p>
 <p class="scope"><b>범위</b> 구성과 기능은 AI를 활용해 구현했고, 이후 팀원이 확장했습니다. 외형 스킨은 팀원 작업입니다.</p>
 </div></div>
-<div class="item"><h4>감옥 방 · UI 문구 · 튜토리얼</h4><div class="body">
+<div class="item"><h4>감옥 방, UI 문구, 튜토리얼</h4><div class="body">
 <ul class="plain kv" style="--kw:8.4em">
 <li><b>감옥 방</b><span>독립 감옥 방 씬의 초기 버전을 만들었습니다. 최종 게임에서 잡힌 야옹이는 맵과 떨어진 별도의 감옥 방으로 이동해 탈출 퍼즐을 풀고 돌아옵니다.</span></li>
 <li><b>UI 안내 문구</b><span>플레이어가 상황을 이해하도록 돕는 UI 문구를 다듬었습니다. 영어로 남은 UI 문자열을 한글 용어로 통일했고, 첫 실행 안내, 아이템전 가이드, 포획 감점 표시 등의 문구를 작성했습니다.</span></li>
@@ -549,12 +606,14 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 </div>
 
 <div class="note"><b>팀 협업에 대해.</b> 맵이 합쳐진 뒤에는 충돌 수정, 벽 이음새 보정, 최적화처럼 팀원이 함께 다듬은 부분이 많습니다. 인게임 HUD 중 점수 게이지, 미니맵, 마이크 표시와 타이틀 아트는 팀원 작업입니다. 마이크 표시의 아이콘 그림은 제가 만든 초기 HUD에서 가져간 것입니다.</div>
-<div class="note"><b>에셋 출처.</b> 맵의 3D 소품은 Synty Studios 에셋(POLYGON Office · Police Station · Heist · Generic, Shop Interiors)을 사용했고, 소품의 배치와 설계는 직접 했습니다.</div>
+<div class="note"><b>에셋 출처.</b> 맵의 3D 소품은 Synty Studios 에셋(POLYGON Office, Police Station, Heist, Generic, Shop Interiors)을 사용했고, 소품의 배치와 설계는 직접 했습니다.</div>
 </div>
+<div class="pfoot"><a href="#projects">← 목록으로</a><a href="#chess">다음 프로젝트: Clown to Crown →</a></div>
 </article>
 
 <!-- ================= Clown to Crown ================= -->
 <article class="proj" id="chess">
+<a class="pback" href="#projects">← 목록으로</a>
 <div class="proj-head"><h2>Clown to Crown <span style="font-size:15px;font-weight:400;color:var(--sub)">솔로 체스 퍼즐</span></h2><span class="badge">PERSONAL</span></div>
 <div class="proj-top">
 <div class="gal" tabindex="0" aria-label="Clown to Crown 이미지 갤러리">
@@ -572,19 +631,20 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 <div class="thumbs"></div>
 </div>
 <aside class="info">
-<figure class="capsule"><img src="images/chess/title.jpg" width="1280" height="720" alt="Clown to Crown 타이틀 화면" loading="lazy"><figcaption>타이틀 화면 · 로고와 마우스 아이콘은 직접 제작</figcaption></figure>
+<figure class="capsule"><img src="images/chess/title.jpg" width="1280" height="720" alt="Clown to Crown 타이틀 화면" loading="lazy"></figure>
 <p class="desc">체스와 고전 퍼즐 '나이트의 여행'을 모티브로 한 2D 퍼즐입니다. 매 턴 기물을 골라 캐릭터에 그 기물의 규칙을 적용해 한 번 움직이고, 보드의 왕관을 모두 모으면 클리어합니다.</p>
 <dl>
 <dt>기간</dt><dd>2026.09 (9일)</dd>
 <dt>인원</dt><dd>1인</dd>
-<dt>담당</dt><dd>시스템 설계 · 레벨 디자인</dd>
-<dt>사용 도구</dt><dd>Unity · Excel/CSV · Git/GitHub · Claude Code(AI)</dd>
+<dt>담당</dt><dd>시스템 설계, 레벨 디자인</dd>
+<dt>사용 도구</dt><dd>Unity, Excel/CSV, Git/GitHub, Claude Code(AI)</dd>
+<dt>결과</dt><dd>스테이지 32개, 월드 맵, 진행 저장이 들어 있습니다.</dd>
 </dl>
 </aside>
 </div>
 
 <div class="proj-body">
-<h3 class="sec-title first"><small>MY WORK</small>내가 한 일</h3>
+<h3 class="sec-title first"><small>MY WORK</small>담당 작업</h3>
 <div class="items">
 <div class="item"><h4>규칙 설계</h4><div class="body">
 <p><b>6종 기물의 규칙을 하나의 턴 구조로 묶고, 칸 상태 3가지를 더해 퍼즐 규칙을 설계했습니다.</b></p>
@@ -616,9 +676,9 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 <p class="scope"><b>범위</b> 규칙은 AI와 논의하며 설계했고, 구현은 AI(Claude Code)를 활용했습니다.</p>
 </div></div>
 <div class="item"><h4>규칙 판정 원칙</h4><div class="body">
-<p><b>기물 상태가 매 턴 선택 → 규칙 적용 → 1회 이동 → 해제로 반복되는 구조라서, 이동 이력을 추적하지 않고 현재 위치만으로 판정하도록 설계했습니다.</b></p>
+<p><b>기물 상태가 매 턴 선택 → 규칙 적용 → 1회 이동 → 해제로 반복되는 구조라서, 이동 이력은 되도록 추적하지 않고 현재 위치를 기준으로 판정하도록 설계했습니다.</b></p>
 <ul class="plain">
-<li><b>이력 없이 위치만으로 판정</b> 캐슬링, 앙파상, 폰의 2칸 전진을 첫 이동 여부나 직전 턴 행동이 아니라 캐릭터와 오브젝트의 현재 위치만으로 판정합니다.</li>
+<li><b>위치 기준 판정</b> 캐슬링, 앙파상, 폰의 2칸 전진을 캐릭터와 오브젝트의 현재 위치로 판정합니다. 조건이 더 붙는 것은 두 가지입니다. 캐슬링은 킹 상태로 이동한 적이 없어야 하고, 앙파상은 스테이지 첫 턴에만 됩니다.</li>
 <li><b>50수 규칙·3회 동형 반복</b> 구현하지 않기로 결정했습니다. 퍼즐에 필요 없다고 판단했습니다.</li>
 <li><b>체크·체크메이트</b> 시스템은 구현했지만, 솔로 체스에 가까운 이 게임에서 상대의 수를 강요하는 체크와는 맞지 않는다고 보아 모든 스테이지에서 꺼 두었습니다. Ex 스테이지에서 활용할 여지가 있을지 몰라 기능 자체는 남겨 두었습니다.</li>
 </ul>
@@ -628,7 +688,7 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 </ul>
 </div></div>
 <div class="item"><h4>스테이지 32개</h4><div class="body">
-<p><b>월드마다 새 기물을 하나씩 소개하고 응용 스테이지로 확장했으며, 룩 월드를 뺀 다섯 월드에는 Ex 스테이지로 규칙의 한계를 시험하는 난이도 곡선으로 설계했습니다.</b></p>
+<p><b>월드마다 새 기물을 하나씩 소개하고 응용 스테이지로 확장했습니다.</b></p>
 <ul class="plain kv" style="--kw:3.4em">
 <li><b>구성</b><span>일반 스테이지 26개(월드 6개), Ex 스테이지 5개, 마지막 올피스 스테이지 X-X 1개</span></li>
 </ul>
@@ -653,6 +713,7 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 <p class="lab how"><b>과정</b></p>
 <ul class="plain">
 <li>스테이지를 만들기 전에 스테이지마다 알려 줄 행마 정보를 엑셀 목록으로 정리하기 시작했습니다. 3월드까지 작성했습니다. 예를 들어 1-1은 폰의 행마법, 2-2는 장애물을 넘는 나이트의 행마법입니다.</li>
+<li>두세 명에게 가볍게 플레이해 보게 했더니 한 스테이지에서 예상보다 오래 막혔습니다. 해답에 나이트가 뒤로 이동하는 수가 들어 있었고, 기물을 전진시켜 풀 수 있도록 구성을 고쳤습니다.</li>
 </ul>
 <p class="scope"><b>범위</b> 스테이지를 제작하는 방법은 AI가 제안했고, 그 방법을 따라 각 스테이지를 직접 설계했습니다.</p>
 </div></div>
@@ -663,8 +724,8 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 <li>스테이지는 처음에는 PPTX로 만들었는데, AI가 좌표를 잘못 읽었고 변경 내역도 git으로 볼 수 없었습니다. 보이는 위치가 곧 좌표가 되는 텍스트 그리드(CSV)로 바꿔 좌표를 잘못 읽는 문제를 없앴습니다.</li>
 </ul>
 <div class="figs two">
-<figure><img src="images/chess/stage_ppt.jpg" width="1280" height="720" alt="PPT로 만든 연습용 스테이지" loading="lazy"><figcaption><b>초기 방식 · PPT</b> 처음에는 PPT에 보드와 기호표를 그려 스테이지를 만들었습니다. 구현 확인용 연습 스테이지(0-0)로, 실제 게임에는 들어가지 않았습니다.</figcaption></figure>
-<figure><img src="images/chess/stage_1-1_csv.png" width="1140" height="480" alt="1-1 스테이지의 엑셀(CSV) 텍스트 그리드" loading="lazy"><figcaption><b>현재 방식 · CSV</b> 1-1 스테이지의 텍스트 그리드입니다. 같은 데이터가 갤러리의 1-1 화면이 됩니다.</figcaption></figure>
+<figure><img src="images/chess/stage_ppt.jpg" width="1280" height="720" alt="PPT로 만든 연습용 스테이지" loading="lazy"><figcaption><b>초기 방식(PPT)</b> 처음에는 PPT에 보드와 기호표를 그려 스테이지를 만들었습니다. 구현 확인용 연습 스테이지(0-0)로, 실제 게임에는 들어가지 않았습니다.</figcaption></figure>
+<figure><img src="images/chess/stage_1-1_csv.png" width="1140" height="480" alt="1-1 스테이지의 엑셀(CSV) 텍스트 그리드" loading="lazy"><figcaption><b>현재 방식(CSV)</b> 1-1 스테이지의 텍스트 그리드입니다. 같은 데이터가 갤러리의 1-1 화면이 됩니다.</figcaption></figure>
 </div>
 <p class="lab"><b>작성 예시</b> 1-4 Take!</p>
 <pre>selection: Pawn=2, Knight=0, Bishop=0, Rook=0, Queen=0, King=0
@@ -695,21 +756,23 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 <div class="item"><h4>UI·그래픽 제작</h4><div class="body">
 <p><b>타이틀 로고, 마우스 아이콘, 손그림 안내, 화면 전환 프레임을 직접 만들었습니다.</b></p>
 <ul class="plain kv" style="--kw:13.4em">
-<li><b>타이틀 로고 · 마우스 아이콘</b><span>타이틀 화면</span></li>
+<li><b>타이틀 로고, 마우스 아이콘</b><span>타이틀 화면</span></li>
 <li><b>손그림 안내</b><span>1-1 스테이지의 기물 선택·칸 선택 안내</span></li>
 <li><b>화면 전환 프레임</b><span>스테이지에 들어갈 때의 화면 전환 연출</span></li>
-<li><b>도구</b><span>Figma · 그림판</span></li>
+<li><b>도구</b><span>Figma, 그림판</span></li>
 </ul>
-<p class="lab why"><b>의도</b> 게임이 단순한 형태의 그래픽과 화면 위주라서, 스톱모션 같은 연출이나 손그림 같은 요소도 충분히 어울릴 수 있다고 보았습니다.</p>
+<p class="lab why"><b>의도</b> 게임이 단순한 형태의 그래픽과 화면 위주라서, 스톱모션 같은 연출이나 손그림 같은 요소도 어울릴 수 있다고 보았습니다.</p>
 </div></div>
 </div>
 
-<div class="note"><b>에셋 출처.</b> 기물 이미지는 Wikimedia Commons에서 가져왔습니다. 일반 기물은 <a href="https://commons.wikimedia.org/wiki/File:Chess_plt45.svg" target="_blank" rel="noopener">Cburnett</a>, 광대 기물은 <a href="https://commons.wikimedia.org/wiki/File:Chess_tlt45.svg" target="_blank" rel="noopener">Mykola Dolgalov(NikNaks93 벡터화)</a>의 작품이고, 둘 다 <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ko" target="_blank" rel="noopener">CC BY-SA 3.0</a> 라이선스로 이용했습니다. UI 키트와 이펙트는 Layer Lab(GUI-MonoRound, Cartoon Casual VFX Pack), 아이콘은 Soonsoon Studio(SPUM Retro UI Set), 배경음악은 GWriterStudio(Casual Music), 효과음은 Andrea Baroni · Cyberleaf Studio(Modern UI SFX)의 에셋을 사용했습니다.</div>
+<div class="note"><b>에셋 출처.</b> 기물 이미지는 Wikimedia Commons에서 가져왔습니다. 일반 기물은 <a href="https://commons.wikimedia.org/wiki/File:Chess_plt45.svg" target="_blank" rel="noopener">Cburnett</a>, 광대 기물은 <a href="https://commons.wikimedia.org/wiki/File:Chess_tlt45.svg" target="_blank" rel="noopener">Mykola Dolgalov(NikNaks93 벡터화)</a>의 작품이고, 둘 다 <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ko" target="_blank" rel="noopener">CC BY-SA 3.0</a> 라이선스로 이용했습니다. UI 키트와 이펙트는 Layer Lab(GUI-MonoRound, Cartoon Casual VFX Pack), 아이콘은 Soonsoon Studio(SPUM Retro UI Set), 배경음악은 GWriterStudio(Casual Music), 효과음은 Andrea Baroni, Cyberleaf Studio(Modern UI SFX)의 에셋을 사용했습니다.</div>
 </div>
+<div class="pfoot"><a href="#projects">← 목록으로</a><a href="#axis7">다음 프로젝트: AXIS7 →</a></div>
 </article>
 
 <!-- ================= AXIS7 ================= -->
 <article class="proj" id="axis7">
+<a class="pback" href="#projects">← 목록으로</a>
 <div class="proj-head"><h2>AXIS7 <span style="font-size:15px;font-weight:400;color:var(--sub)">7레인 리듬 액션</span></h2><span class="badge">TEAM</span></div>
 <div class="proj-top">
 <div class="gal" tabindex="0" aria-label="AXIS7 이미지 갤러리">
@@ -719,7 +782,7 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 <div class="slide" data-label="곡 선택" data-thumb="images/axis7/songlist.jpg"><div class="stage "><figure><span class="lbl">구현 화면</span><img src="images/axis7/songlist.jpg" width="1280" height="720" alt="곡 선택 화면 구현" loading="lazy"></figure></div><p class="cap"><b>곡 선택</b> — 난이도 탭, 곡 목록, 하단 키 안내.</p></div>
 <div class="slide" data-label="커버 아트" data-thumb="images/axis7/cover_art.jpg"><div class="stage "><figure><span class="lbl">직접 제작</span><img src="images/axis7/cover_art.jpg" width="1280" height="720" alt="수록곡 5곡의 앨범 커버 아트" loading="lazy"></figure></div><p class="cap"><b>앨범 커버 아트 5종</b> — 위 줄은 Acrobatrapeze, Xanthium, Ibis Step, 아래 줄은 SKYCAT, 7ransition to 7wilight입니다. 수록곡마다 직접 만들었습니다.</p></div>
 <div class="slide" data-label="플레이" data-thumb="images/axis7/play.jpg"><div class="stage "><figure><span class="lbl">구현 화면</span><img src="images/axis7/play.jpg" width="1280" height="720" alt="플레이 화면 구현" loading="lazy"></figure></div><p class="cap"><b>플레이</b> — 7레인, 판정선, 키 입력 보드. 구현 화면에는 콤보, 판정, 정확도, 게이지가 표시됩니다.</p></div>
-<div class="slide" data-label="Hard 플레이" data-thumb="images/axis7/play_hard.jpg"><div class="stage "><figure><span class="lbl">구현 화면</span><img src="images/axis7/play_hard.jpg" width="1280" height="720" alt="Acrobatrapeze Hard 플레이 화면" loading="lazy"></figure></div><p class="cap"><b>Hard 채보 플레이 · Acrobatrapeze Hard 19</b> — 여러 레인에 노트가 흩어져 내려오고, 가운데 스페이스 레인의 빨간 노트도 함께 쓰이는 Hard 난이도 장면입니다.</p></div>
+<div class="slide" data-label="Hard 플레이" data-thumb="images/axis7/play_hard.jpg"><div class="stage "><figure><span class="lbl">구현 화면</span><img src="images/axis7/play_hard.jpg" width="1280" height="720" alt="Acrobatrapeze Hard 플레이 화면" loading="lazy"></figure></div><p class="cap"><b>Hard 채보 플레이, Acrobatrapeze Hard 19</b> — 여러 레인에 노트가 흩어져 내려오고, 가운데 스페이스 레인의 빨간 노트도 함께 쓰이는 Hard 난이도 장면입니다.</p></div>
 <div class="slide" data-label="결과" data-thumb="images/axis7/result.jpg"><div class="stage "><figure><span class="lbl">구현 화면</span><img src="images/axis7/result.jpg" width="1280" height="720" alt="결과 화면 구현" loading="lazy"></figure></div><p class="cap"><b>결과</b> — 곡 정보, 최대 콤보와 점수, 판정별 횟수, 랭크.</p></div>
 <div class="slide" data-label="튜토리얼" data-thumb="images/axis7/tutorial.jpg"><div class="stage"><figure><span class="lbl">구현 화면</span><img src="images/axis7/tutorial.jpg" width="1280" height="720" alt="튜토리얼 플레이 화면 구현" loading="lazy"></figure></div><p class="cap"><b>튜토리얼</b> — 곡 이름이 'Tutorial'로 표시되는 연습 플레이 화면입니다.</p></div>
 <div class="slide" data-label="설정" data-thumb="images/axis7/settings.jpg"><div class="stage "><figure><span class="lbl">구현 화면</span><img src="images/axis7/settings.jpg" width="1280" height="720" alt="설정 화면 구현" loading="lazy"></figure></div><p class="cap"><b>설정</b> — 스크롤 속도, 오디오 오프셋, 유저 오프셋 조절.</p></div>
@@ -728,19 +791,20 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 <div class="thumbs"></div>
 </div>
 <aside class="info">
-<figure class="capsule"><img src="images/axis7/title.jpg" width="960" height="540" alt="AXIS7 타이틀 화면" loading="lazy"><figcaption>타이틀 화면 · 로고와 앨범 커버 아트는 직접 제작</figcaption></figure>
+<figure class="capsule"><img src="images/axis7/title.jpg" width="960" height="540" alt="AXIS7 타이틀 화면" loading="lazy"></figure>
 <p class="desc">6키에 중앙 스페이스 레인을 더한 7레인 구조의 PC 리듬게임입니다.</p>
 <dl>
 <dt>기간</dt><dd>2026.07 ~ 08 (3주)</dd>
 <dt>인원</dt><dd>2인 (팀 7emp0)</dd>
-<dt>담당</dt><dd>UI/UX 기획 · 레벨 디자인(채보) · 사운드 · 로고·커버 아트</dd>
-<dt>사용 도구</dt><dd>Figma · BandLab · ibis&nbsp;Paint&nbsp;X · 채보&nbsp;편집기(팀원&nbsp;제작) · Git/GitHub</dd>
+<dt>담당</dt><dd>UI/UX 기획, 채보 제작, 사운드, 로고·커버 아트</dd>
+<dt>사용 도구</dt><dd>Figma, BandLab, ibis&nbsp;Paint&nbsp;X, 채보&nbsp;편집기(팀원&nbsp;제작), Git/GitHub</dd>
+<dt>결과</dt><dd>수록곡 5곡과 채보 13개로 NAN 2026에 제출했습니다.</dd>
 </dl>
 </aside>
 </div>
 
 <div class="proj-body">
-<h3 class="sec-title first"><small>MY WORK</small>내가 한 일</h3>
+<h3 class="sec-title first"><small>MY WORK</small>담당 작업</h3>
 <div class="items">
 <div class="item"><h4>UI/UX 기획</h4><div class="body">
 <p><b>타이틀, 곡 선택, 플레이, 결과, 설정, 게임 오버, 일시정지 7종 화면을 기획하고 Figma 목업으로 공유했습니다.</b></p>
@@ -755,14 +819,31 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 <tr><td>게임 오버</td><td>GAME OVER, RETRY / SELECT SONG 버튼</td></tr>
 <tr><td>일시정지</td><td>PAUSE, Continue / Restart / Select Song 버튼</td></tr>
 </tbody></table></div>
-<div class="figs four">
-<figure><img src="images/axis7/mock_title.jpg" width="1280" height="720" alt="타이틀 화면 목업" loading="lazy"><figcaption><b>타이틀</b></figcaption></figure>
-<figure><img src="images/figma/axis_select.png" width="900" height="506" alt="곡 선택 화면 목업" loading="lazy"><figcaption><b>곡 선택</b> 곡 이미지는 임시입니다.</figcaption></figure>
-<figure><img src="images/figma/axis_ingame.png" width="900" height="507" alt="인게임 화면 목업" loading="lazy"><figcaption><b>플레이</b></figcaption></figure>
-<figure><img src="images/figma/axis_result.png" width="1200" height="676" alt="결과 화면 목업" loading="lazy"><figcaption><b>결과</b></figcaption></figure>
-<figure><img src="images/axis7/mock_settings.jpg" width="1280" height="720" alt="설정 화면 목업" loading="lazy"><figcaption><b>설정</b> 2, 3번 항목은 임시 이름입니다.</figcaption></figure>
-<figure><img src="images/axis7/mock_gameover.jpg" width="1280" height="720" alt="게임 오버 화면 목업" loading="lazy"><figcaption><b>게임 오버</b></figcaption></figure>
-<figure><img src="images/figma/axis_pause.png" width="1200" height="675" alt="일시정지 화면 목업" loading="lazy"><figcaption><b>일시정지</b></figcaption></figure>
+<div class="cmp">
+<div class="pair"><b>타이틀</b><div class="pr">
+<figure><img src="images/axis7/mock_title.jpg" width="1280" height="720" alt="타이틀 화면 목업" loading="lazy"><figcaption>목업</figcaption></figure>
+<figure><img src="images/axis7/title.jpg" width="960" height="540" alt="타이틀 화면 구현" loading="lazy"><figcaption>구현</figcaption></figure>
+</div></div>
+<div class="pair"><b>곡 선택</b><div class="pr">
+<figure><img src="images/figma/axis_select.png" width="900" height="506" alt="곡 선택 화면 목업" loading="lazy"><figcaption>목업. 곡 이미지는 임시입니다.</figcaption></figure>
+<figure><img src="images/axis7/songlist.jpg" width="1280" height="720" alt="곡 선택 화면 구현" loading="lazy"><figcaption>구현</figcaption></figure>
+</div></div>
+<div class="pair"><b>플레이</b><div class="pr">
+<figure><img src="images/figma/axis_ingame.png" width="900" height="507" alt="플레이 화면 목업" loading="lazy"><figcaption>목업</figcaption></figure>
+<figure><img src="images/axis7/play.jpg" width="1280" height="720" alt="플레이 화면 구현" loading="lazy"><figcaption>구현</figcaption></figure>
+</div></div>
+<div class="pair"><b>결과</b><div class="pr">
+<figure><img src="images/figma/axis_result.png" width="1200" height="676" alt="결과 화면 목업" loading="lazy"><figcaption>목업</figcaption></figure>
+<figure><img src="images/axis7/result.jpg" width="1280" height="720" alt="결과 화면 구현" loading="lazy"><figcaption>구현</figcaption></figure>
+</div></div>
+<div class="pair"><b>설정</b><div class="pr">
+<figure><img src="images/axis7/mock_settings.jpg" width="1280" height="720" alt="설정 화면 목업" loading="lazy"><figcaption>목업. 2, 3번 항목은 임시 이름입니다.</figcaption></figure>
+<figure><img src="images/axis7/settings.jpg" width="1280" height="720" alt="설정 화면 구현" loading="lazy"><figcaption>구현</figcaption></figure>
+</div></div>
+<div class="pair"><b>게임 오버, 일시정지</b><div class="pr">
+<figure><img src="images/axis7/mock_gameover.jpg" width="1280" height="720" alt="게임 오버 화면 목업" loading="lazy"><figcaption>게임 오버 목업</figcaption></figure>
+<figure><img src="images/figma/axis_pause.png" width="1200" height="675" alt="일시정지 화면 목업" loading="lazy"><figcaption>일시정지 목업</figcaption></figure>
+</div></div>
 </div>
 <p class="scope">Figma 목업 7종입니다.</p>
 </div></div>
@@ -780,11 +861,11 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 <tr><td>가장 높게</td><td>Y 750</td><td>내리는 폭과 같은 폭만큼 올림</td></tr>
 </tbody></table></div>
 <div class="figs">
-<figure><img src="images/axis7/judge_default.jpg" width="624" height="648" alt="판정선 기본 위치 시안" loading="lazy"><figcaption><b>기본 · Y 800</b></figcaption></figure>
-<figure><img src="images/axis7/judge_lowest.jpg" width="624" height="648" alt="판정선 가장 낮은 위치 시안" loading="lazy"><figcaption><b>가장 낮게 · Y 850</b></figcaption></figure>
-<figure><img src="images/axis7/judge_highest.jpg" width="624" height="648" alt="판정선 가장 높은 위치 시안" loading="lazy"><figcaption><b>가장 높게 · Y 750</b></figcaption></figure>
+<figure><img src="images/axis7/judge_default.jpg" width="624" height="648" alt="판정선 기본 위치 시안" loading="lazy"><figcaption><b>기본 Y 800</b></figcaption></figure>
+<figure><img src="images/axis7/judge_lowest.jpg" width="624" height="648" alt="판정선 가장 낮은 위치 시안" loading="lazy"><figcaption><b>가장 낮게 Y 850</b></figcaption></figure>
+<figure><img src="images/axis7/judge_highest.jpg" width="624" height="648" alt="판정선 가장 높은 위치 시안" loading="lazy"><figcaption><b>가장 높게 Y 750</b></figcaption></figure>
 </div>
-<p class="scope">세 상태에서 판정선과 가림막이 놓일 위치를 Figma 시안으로 정했습니다.</p>
+<p class="scope">세 상태에서 판정선과 그 아래를 가리는 판의 위치를 Figma 시안으로 정했습니다. Y값은 1920×1080 화면 기준 좌표입니다.</p>
 </div></div>
 <div class="item"><h4>채보</h4><div class="body">
 <p><b>수록곡별 채보 설계 방향을 세우고, 4곡의 채보(노트 패턴) 11개를 제작했습니다.</b></p>
@@ -813,9 +894,9 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 </div>
 <p class="lab why"><b>의도</b></p>
 <ul class="plain">
-<li>난이도를 나누는 정해진 기준은 없었고, 패턴 모양과 노트 밀도를 중심으로 조절했습니다. 노트 밀도는 위 그래프의 초당 노트 수로 볼 수 있습니다.</li>
+<li>패턴 모양과 노트 밀도를 중심으로 난이도를 조절했습니다.</li>
 <li><b>낮은 난이도</b> 한 번에 나오는 레인 수를 적게 하고 16비트 간격을 자제했습니다.</li>
-<li><b>높은 난이도</b> 동시에 여러 레인에 노트를 두고 16비트·24비트 같은 빠른 템포도 적극적으로 썼습니다.</li>
+<li><b>높은 난이도</b> 동시에 여러 레인에 노트를 두고 16비트·24비트 같은 빠른 템포도 썼습니다.</li>
 </ul>
 </div></div>
 <div class="item"><h4>사운드</h4><div class="body">
@@ -844,10 +925,11 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 <div class="note"><b>협업 방식.</b> 게임 기획서(판정 시스템 등)는 팀원이 작성했습니다. 목업을 Figma로 공유하면 팀원이 Unity에 반영했고, 음원과 채보 데이터를 전달하면 팀원이 수록곡으로 등록했습니다.</div>
 <div class="note"><b>에셋 출처.</b> 글꼴은 Asta Sans(42dot, SIL OFL 1.1)를 사용했습니다.</div>
 </div>
+<div class="pfoot"><a href="#projects">← 목록으로</a><a href="#thieflings">다음 프로젝트: 야옹이는 못말려 →</a></div>
 </article>
 </div></section>
 
-<footer>© 2026 박원균 ·<a class="copy-mail" href="mailto:nuyknow@gmail.com" title="누르면 주소가 복사됩니다">nuyknow@gmail.com</a></footer>
+<footer>© 2026 박원균 <a class="copy-mail" href="mailto:nuyknow@gmail.com" title="누르면 주소가 복사됩니다">nuyknow@gmail.com</a></footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="이미지 확대" hidden><button type="button" aria-label="닫기">×</button><img alt=""><p></p></div>
@@ -998,7 +1080,7 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
     last=document.activeElement;
     var fig=img.closest('figure'),lbl=fig&&fig.querySelector('.lbl');
     im.src=img.currentSrc||img.src;im.alt=img.alt;
-    cp.textContent=(lbl?lbl.textContent+' · ':'')+img.alt;
+    cp.textContent=(lbl?lbl.textContent+': ':'')+img.alt;
     lb.hidden=false;document.body.style.overflow='hidden';
     lb.querySelector('button').focus();
   }
@@ -1008,63 +1090,39 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
   }
   document.addEventListener('click',function(e){
     var t=e.target;
-    if(t.tagName==='IMG'&&(t.closest('.stage')||t.closest('.capsule')||t.closest('.figs'))){open(t);return;}
+    if(t.tagName==='IMG'&&(t.closest('.stage')||t.closest('.capsule')||t.closest('.figs')||t.closest('.cmp'))){open(t);return;}
     if(!lb.hidden&&(t===lb||t===im||t.tagName==='BUTTON'||t===cp)) close();
   });
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!lb.hidden) close();});
 })();
 
-/* 프로젝트 탭 */
+/* 홈 목록과 상세 화면 전환: 주소의 #프로젝트id 또는 #항목id에 따라 보여 줄 화면을 정함 */
 (function(){
   var sec=document.getElementById('projects');
   if(!sec) return;
-  var bar=sec.querySelector('.ptabbar');
-  var links=[].slice.call(sec.querySelectorAll('[data-tab]'));
-  var tabs=bar?[].slice.call(bar.querySelectorAll('[role="tab"]')):[];
   var panels=[].slice.call(sec.querySelectorAll('.proj'));
-  if(!links.length||!panels.length) return;
+  if(!panels.length) return;
   sec.classList.add('tabs-on');
-  function has(id){return panels.some(function(p){return p.id===id;});}
-  function show(id){
-    if(!has(id)) id=panels[0].id;
-    panels.forEach(function(p){p.classList.toggle('active',p.id===id);});
-    links.forEach(function(l){
-      var on=l.getAttribute('data-tab')===id;
-      l.classList.toggle('sel',on);
-      if(l.getAttribute('role')==='tab'){l.setAttribute('aria-selected',on?'true':'false');l.tabIndex=on?0:-1;}
+  function jump(el){
+    window.requestAnimationFrame(function(){
+      if(el) el.scrollIntoView({behavior:'instant',block:'start'});
+      else window.scrollTo({top:0,behavior:'instant'});
     });
-    if(bar){var c=bar.querySelector('.sel');if(c) bar.scrollLeft=c.offsetLeft-(bar.clientWidth-c.offsetWidth)/2;}
-    if(window.equalizeGalleries) window.requestAnimationFrame(window.equalizeGalleries);
   }
-  function go(id){
-    var p=document.getElementById(id);
-    if(p) window.requestAnimationFrame(function(){p.scrollIntoView({behavior:'smooth',block:'start'});});
-  }
-  links.forEach(function(l){
-    l.addEventListener('click',function(e){
-      e.preventDefault();
-      var id=l.getAttribute('data-tab');
-      try{history.replaceState(null,'','#'+id);}catch(err){}
-      show(id);go(id);
-    });
-  });
-  tabs.forEach(function(t,i){
-    t.addEventListener('keydown',function(e){
-      var n=-1;
-      if(e.key==='ArrowRight') n=(i+1)%tabs.length;
-      if(e.key==='ArrowLeft') n=(i-1+tabs.length)%tabs.length;
-      if(n>=0){e.preventDefault();tabs[n].focus();}
-    });
-  });
-  function fromHash(init){
+  function route(){
     var h=location.hash.slice(1);
-    var el=h?document.getElementById(h):null,pp=el&&el.closest?el.closest('.proj'):null;
-    if(has(h)){show(h);go(h);}
-    else if(pp){if(!pp.classList.contains('active')) show(pp.id);if(init===true) go(h);}
-    else show(panels[0].id);
+    var el=h?document.getElementById(h):null;
+    var p=el&&el.closest?el.closest('.proj'):null;
+    var changed=!!p&&!p.classList.contains('active');
+    document.body.classList.toggle('detail',!!p);
+    panels.forEach(function(x){x.classList.toggle('active',x===p);});
+    if(p){
+      if(changed&&window.equalizeGalleries) window.equalizeGalleries();
+      jump(el===p?null:el);
+    }else jump(h==='projects'||h==='reviews'?el:null);
   }
-  window.addEventListener('hashchange',fromHash);
-  fromHash(true);
+  window.addEventListener('hashchange',route);
+  route();
 })();
 
 /* 프로젝트 목차 자동 생성: 소제목(h3)·그룹(h4.grp)·항목(.item)의 제목을 읽어서 만듭니다 */
@@ -1108,8 +1166,10 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
     lists.forEach(function(L){
       if(!L.proj.classList.contains('active')&&L.proj.offsetParent===null) return;
       var cur=null;
-      L.items.forEach(function(it){if(it.el.getBoundingClientRect().top<=190) cur=it;});
+      L.items.forEach(function(it){if(it.el.getBoundingClientRect().top<=120) cur=it;});
       if(!cur) cur=L.items[0];
+      /* 페이지 끝에서는 마지막 항목이 위까지 올라오지 못하므로 마지막 항목을 강조 */
+      if(window.innerHeight+window.pageYOffset>=document.documentElement.scrollHeight-2) cur=L.items[L.items.length-1];
       L.items.forEach(function(it){it.a.classList.toggle('cur',it===cur);});
       if(cur&&cur.a.scrollIntoView&&cur.a.offsetParent){
         var box=cur.a.parentNode;
