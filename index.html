@@ -81,7 +81,6 @@ footer{padding:36px 0;color:var(--sub);font-size:13px;text-align:center}
 .lb button{position:absolute;top:14px;right:18px;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:24px;width:40px;height:40px;border-radius:50%;cursor:pointer}
 
 /* ---------- 프로젝트 선택 카드 (탭) ---------- */
-.badge{font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--accent);background:var(--soft);padding:1px 8px;border-radius:99px}
 
 /* ---------- 따라다니는 프로젝트 전환 줄 ---------- */
 
@@ -121,7 +120,8 @@ footer{padding:36px 0;color:var(--sub);font-size:13px;text-align:center}
 .stage.three{grid-template-columns:repeat(3,1fr)}
 .stage figure{position:relative;margin:0;min-width:0;min-height:0}
 .stage img{width:100%;height:100%;object-fit:contain;display:block;background:#16161a}
-.stage .lbl{position:absolute;left:8px;top:8px;font-size:11px;font-weight:700;letter-spacing:.04em;padding:1px 8px;border-radius:99px;background:rgba(0,0,0,.62);color:#fff}
+.stage video{cursor:pointer;width:100%;height:100%;object-fit:contain;display:block;background:#16161a}
+.stage .lbl{position:absolute;pointer-events:none;left:8px;top:8px;font-size:11px;font-weight:700;letter-spacing:.04em;padding:1px 8px;border-radius:99px;background:rgba(0,0,0,.62);color:#fff}
 .cap{font-size:13px;color:var(--sub);margin:8px 2px 0;min-height:var(--capmin,44px)}
 .gal .arrow{display:none}
 .gal.on.multi .arrow{display:flex;position:absolute;top:var(--arrow-top,30%);transform:translateY(-50%);width:36px;height:56px;align-items:center;justify-content:center;border:0;background:rgba(0,0,0,.45);color:#fff;font-size:26px;cursor:pointer;border-radius:6px;opacity:0;transition:opacity .15s;z-index:2}
@@ -232,7 +232,7 @@ footer{padding:36px 0;color:var(--sub);font-size:13px;text-align:center}
 @media(max-width:700px){
 .figs figcaption,.spec th,.item .scope>b:first-child,.tag,h2 small,.sec-title small{font-size:13px}
 .item p.lab>b:first-child{font-size:13px}
-.badge,.stage .lbl,.figs figure::after,.stage.two::after,.stage.three::after{font-size:12px}
+.stage .lbl,.figs figure::after,.stage.two::after,.stage.three::after{font-size:12px}
 .thumbs span{font-size:11.5px}
 .spec td small{font-size:12px}
 .figs.four:not(.one) img{aspect-ratio:16/10}
@@ -332,6 +332,8 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 /* 게임 분석 글 목록 */
 .reviews{margin-top:48px;scroll-margin-top:76px}
 #projects{scroll-margin-top:56px}
+.rhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;column-gap:12px}
+.rhead span{margin-left:auto;padding-right:4px;color:var(--sub);font-size:13px}
 .rlist{list-style:none;padding:0;margin-top:12px;border-top:1px solid var(--line)}
 .rlist li{border-bottom:1px solid var(--line)}
 .rlist a{display:grid;grid-template-columns:140px minmax(0,1fr) auto;gap:4px 18px;align-items:baseline;padding:12px 4px;text-decoration:none;color:var(--text);font-size:14px;word-break:keep-all}
@@ -391,19 +393,19 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 </div>
 
 <div class="reviews" id="reviews">
-<h2>게임 분석</h2>
+<div class="rhead"><h2>게임 분석</h2><span>네이버 블로그, 새 탭에서 열림</span></div>
 <ul class="rlist">
 <li><a href="https://blog.naver.com/nuyknow/224460262793" target="_blank" rel="noopener"><b>Big Walk</b><span>소개 영상의 장면 구성과 순서가 전달하는 플레이 경험</span><time>2026.10</time></a></li>
 <li><a href="https://blog.naver.com/nuyknow/224436622637" target="_blank" rel="noopener"><b>낚시 방법</b><span>낚시와 전투로 나뉜 '잡기'가 솔로·멀티플레이에서 주는 경험</span><time>2026.10</time></a></li>
 <li><a href="https://blog.naver.com/nuyknow/224409104348" target="_blank" rel="noopener"><b>Cinderia</b><span>캐릭터의 전투 방식과 전투 방 구조에 따른 전투 경험</span><time>2026.09</time></a></li>
-<li><a href="https://blog.naver.com/nuyknow/224393750624" target="_blank" rel="noopener"><b>쿠키런: 크럼블</b><span>초기 스테이지(1-1~1-5)가 신규 유저의 적응을 유도하는 방식</span><time>2026.08</time></a></li>
+<li><a href="https://blog.naver.com/nuyknow/224393750624" target="_blank" rel="noopener"><b>쿠키런: 크럼블</b><span>초기 스테이지가 신규 유저의 적응을 유도하는 방식</span><time>2026.08</time></a></li>
 </ul>
 </div>
 
 <!-- ================= 야옹이는 못말려 ================= -->
 <article class="proj" id="thieflings">
 <a class="pback" href="#projects">← 목록으로</a>
-<div class="proj-head"><h2>야옹이는 못말려 <span style="font-size:15px;font-weight:400;color:var(--sub)">고양이와 수위의 술래잡기</span></h2><span class="badge">TEAM</span></div>
+<div class="proj-head"><h2>야옹이는 못말려 <span style="font-size:15px;font-weight:400;color:var(--sub)">고양이와 수위의 술래잡기</span></h2></div>
 <div class="proj-top">
 <div class="gal" tabindex="0" aria-label="야옹이는 못말려 이미지 갤러리">
 <button class="arrow prev" type="button" aria-label="이전">‹</button>
@@ -614,12 +616,13 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 <!-- ================= Clown to Crown ================= -->
 <article class="proj" id="chess">
 <a class="pback" href="#projects">← 목록으로</a>
-<div class="proj-head"><h2>Clown to Crown <span style="font-size:15px;font-weight:400;color:var(--sub)">솔로 체스 퍼즐</span></h2><span class="badge">PERSONAL</span></div>
+<div class="proj-head"><h2>Clown to Crown <span style="font-size:15px;font-weight:400;color:var(--sub)">솔로 체스 퍼즐</span></h2></div>
 <div class="proj-top">
 <div class="gal" tabindex="0" aria-label="Clown to Crown 이미지 갤러리">
 <button class="arrow prev" type="button" aria-label="이전">‹</button>
 <button class="arrow next" type="button" aria-label="다음">›</button>
 <div class="slides">
+<div class="slide" data-label="플레이 영상" data-thumb="images/chess/play_1-5.jpg"><div class="stage"><figure><span class="lbl">플레이 영상</span><video class="autoclip" src="images/chess/play_1-5.mp4" poster="images/chess/play_1-5.jpg" width="1280" height="720" muted loop playsinline preload="none" tabindex="0" title="누르면 멈추고, 다시 누르면 재생합니다" aria-label="1-5 스테이지 플레이 영상. 누르면 멈추고, 다시 누르면 재생합니다"></video></figure></div><p class="cap"><b>플레이 영상</b> — 1-5 Take and Take!! 스테이지에 들어가 플레이하는 장면입니다.</p></div>
 <div class="slide" data-label="월드 맵" data-thumb="images/chess/world_zoomout.png"><div class="stage"><figure><span class="lbl">게임 화면</span><img src="images/chess/world_zoomout.png" width="1280" height="720" alt="월드 맵 축소 화면" loading="lazy"></figure></div><p class="cap"><b>월드 맵(축소)</b> — 스테이지를 고르는 화면입니다. 파랑은 해금된 스테이지, 초록은 클리어한 스테이지, 회색은 잠긴 스테이지이고, 줌으로 전체 구조를 볼 수 있습니다.</p></div>
 <div class="slide" data-label="월드 맵 확대" data-thumb="images/chess/world_zoomin.png"><div class="stage"><figure><span class="lbl">게임 화면</span><img src="images/chess/world_zoomin.png" width="1280" height="720" alt="월드 맵 확대 화면" loading="lazy"></figure></div><p class="cap"><b>월드 맵(확대)</b> — 같은 화면을 확대한 모습입니다. 현재 선택한 스테이지(1-4 Take!) 주변의 연결을 자세히 볼 수 있습니다.</p></div>
 <div class="slide" data-label="스테이지 시작" data-thumb="images/chess/stage_1-1_name.png"><div class="stage"><figure><span class="lbl">게임 화면</span><img src="images/chess/stage_1-1_name.png" width="1280" height="720" alt="스테이지 시작 화면 1-1 A Pawn" loading="lazy"></figure></div><p class="cap"><b>스테이지 시작</b> — 스테이지에 들어갈 때 번호와 이름(1-1 A Pawn)을 보여 줍니다. 화면 전환 프레임은 직접 만들었습니다.</p></div>
@@ -651,7 +654,7 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 <ul class="plain kv" style="--kw:4.4em">
 <li><b>기물</b><span>폰·나이트·비숍·룩·퀸·킹 6종의 규칙</span></li>
 <li><b>턴 구조</b><span>선택 → 규칙 적용 → 1회 이동 → 해제로 진행합니다. 기물마다 스테이지별 선택 가능 횟수를 제한해 퍼즐의 변수로 씁니다.</span></li>
-<li><b>칸 상태</b><span><i class="sw sw-n"></i>정상<br><i class="sw sw-c"></i>균열: 노랑. 한 번만 지나거나 도착할 수 있고, 그다음에는 붕괴합니다.<br><i class="sw sw-x"></i>붕괴: 검정. 도착할 수 없고, 룩·비숍·퀸은 지나갈 수도 없습니다.</span></li>
+<li><b>칸 상태</b><span><i class="sw sw-n"></i>정상: 몇 번이든 지나가거나 도착할 수 있고, 상태가 바뀌지 않습니다.<br><i class="sw sw-c"></i>균열: 노랑. 한 번만 지나거나 도착할 수 있고, 그다음에는 붕괴합니다.<br><i class="sw sw-x"></i>붕괴: 검정. 도착할 수 없고, 룩·비숍·퀸은 지나갈 수도 없습니다.</span></li>
 <li><b>적 기물</b><span>스테이지에 미리 배치되어 있고 스스로 이동하지 않습니다. 도착한 칸이 적 기물의 공격 범위이면 실패하고, 적 기물이 있는 칸에 도착하면 그 기물을 잡을 수 있습니다.</span></li>
 <li><b>클리어</b><span>보드의 모든 왕관을 얻으면 클리어합니다. 왕관은 그 칸에 도착해야 얻습니다.</span></li>
 </ul>
@@ -688,31 +691,31 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 </ul>
 </div></div>
 <div class="item"><h4>스테이지 32개</h4><div class="body">
-<p><b>월드마다 새 기물을 하나씩 소개하고 응용 스테이지로 확장했습니다.</b></p>
+<p><b>구간마다 새 기물을 하나씩 소개하고 응용 스테이지로 확장했습니다.</b></p>
 <ul class="plain kv" style="--kw:3.4em">
-<li><b>구성</b><span>일반 스테이지 26개(월드 6개), Ex 스테이지 5개, 마지막 올피스 스테이지 X-X 1개</span></li>
+<li><b>구성</b><span>일반 스테이지 26개(6구간), Ex 스테이지 5개, 최종 올피스 스테이지 X-X 1개</span></li>
 </ul>
 <div class="spec-wrap"><table class="spec">
-<thead><tr><th>월드</th><th>소개 기물</th><th>스테이지</th><th>Ex</th></tr></thead>
+<thead><tr><th>구간</th><th>소개 기물</th><th>스테이지</th><th>Ex</th></tr></thead>
 <tbody>
 <tr><td>1</td><td>폰</td><td><i>A Pawn → 1. e4 → 1. d4 → Take! → Take and Take!!</i></td><td><i>It's Not a Bug...1</i> (앙파상)</td></tr>
 <tr><td>2</td><td>나이트</td><td><i>A Knight → A Jumping Knight → Knight Dance → Knight Race → Pawn and Knight</i></td><td><i>Knight's Tour 1</i> (나이트의 여행)</td></tr>
 <tr><td>3</td><td>비숍</td><td><i>A Bishop → Bright and Dark → Minor Duo → The Sniper → Diagonal Swing</i></td><td><i>Infiltration</i></td></tr>
-<tr><td>4</td><td>룩</td><td><i>a Rook → h Rook → The Crossing 1 → The Crossing 2 → The Snake</i></td><td>없음</td></tr>
+<tr><td>4</td><td>룩</td><td><i>a Rook → h Rook → The Crossing 1 → The Crossing 2 → The Snake</i></td><td>—</td></tr>
 <tr><td>5</td><td>퀸</td><td><i>A Queen → Zig-Zag → Major Duo</i></td><td><i>It's Not a Bug...2</i> (프로모션)</td></tr>
 <tr><td>6</td><td>킹</td><td><i>A King → WalKing → Walking and Walking</i></td><td><i>It's Not a Bug...3</i> (캐슬링)</td></tr>
-<tr><td>마지막</td><td>올피스</td><td><i>All Piece Orchestral (X-X)</i></td><td>—</td></tr>
+<tr><td>X</td><td>올피스</td><td><i>All Piece Orchestral (X-X)</i></td><td>—</td></tr>
 </tbody></table></div>
 <p class="lab why"><b>의도</b></p>
 <ul class="plain">
 <li>체스 규칙을 모르는 사람도 할 수 있도록 행마 규칙을 하나씩 알려 주는 순서입니다. 예를 들어 폰은 한 칸 전진 스테이지(1-1)를 먼저, 그다음 시작 줄에서 두 칸 전진하는 스테이지(1-2)를 냅니다.</li>
-<li>Ex 스테이지 중 "It's Not a Bug..." 시리즈(1·5·6월드)는 순서대로 앙파상, 프로모션, 캐슬링을 소재로 했고, 2월드의 "Knight's Tour 1"은 고전 퍼즐 '나이트의 여행'을 모티브로 구성했습니다.</li>
-<li>Ex 스테이지 중 3월드의 "Infiltration"은 특정한 소재 없이, 조금 더 어려운 난이도의 스테이지로 구성하려 했습니다.</li>
+<li>Ex 스테이지 중 "It's Not a Bug..." 시리즈(1·5·6구간)는 순서대로 앙파상, 프로모션, 캐슬링을 소재로 했고, 2구간의 "Knight's Tour 1"은 고전 퍼즐 '나이트의 여행'을 모티브로 구성했습니다.</li>
+<li>Ex 스테이지 중 3구간의 "Infiltration"은 특정한 소재 없이, 조금 더 어려운 난이도의 스테이지로 구성하려 했습니다.</li>
 <li>Ex 스테이지에는 패러디와 밈 같은 유머 요소도 넣어, 규칙과는 별개의 소소한 재미를 주려 했습니다.</li>
 </ul>
 <p class="lab how"><b>과정</b></p>
 <ul class="plain">
-<li>스테이지를 만들기 전에 스테이지마다 알려 줄 행마 정보를 엑셀 목록으로 정리하기 시작했습니다. 3월드까지 작성했습니다. 예를 들어 1-1은 폰의 행마법, 2-2는 장애물을 넘는 나이트의 행마법입니다.</li>
+<li>스테이지를 만들기 전에 스테이지마다 알려 줄 행마 정보를 엑셀 목록으로 정리하기 시작했습니다. 3구간까지 작성했습니다. 예를 들어 1-1은 폰의 행마법, 2-2는 장애물을 넘는 나이트의 행마법입니다.</li>
 <li>두세 명에게 가볍게 플레이해 보게 했더니 한 스테이지에서 예상보다 오래 막혔습니다. 해답에 나이트가 뒤로 이동하는 수가 들어 있었고, 기물을 전진시켜 풀 수 있도록 구성을 고쳤습니다.</li>
 </ul>
 <p class="scope"><b>범위</b> 스테이지를 제작하는 방법은 AI가 제안했고, 그 방법을 따라 각 스테이지를 직접 설계했습니다.</p>
@@ -773,12 +776,13 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 <!-- ================= AXIS7 ================= -->
 <article class="proj" id="axis7">
 <a class="pback" href="#projects">← 목록으로</a>
-<div class="proj-head"><h2>AXIS7 <span style="font-size:15px;font-weight:400;color:var(--sub)">7레인 리듬 액션</span></h2><span class="badge">TEAM</span></div>
+<div class="proj-head"><h2>AXIS7 <span style="font-size:15px;font-weight:400;color:var(--sub)">7레인 리듬 액션</span></h2></div>
 <div class="proj-top">
 <div class="gal" tabindex="0" aria-label="AXIS7 이미지 갤러리">
 <button class="arrow prev" type="button" aria-label="이전">‹</button>
 <button class="arrow next" type="button" aria-label="다음">›</button>
 <div class="slides">
+<div class="slide" data-label="플레이 영상" data-thumb="images/axis7/play_ibis_step.jpg"><div class="stage"><figure><span class="lbl">플레이 영상</span><video class="autoclip" src="images/axis7/play_ibis_step.mp4" poster="images/axis7/play_ibis_step.jpg" width="1280" height="720" muted loop playsinline preload="none" tabindex="0" title="누르면 멈추고, 다시 누르면 재생합니다" aria-label="Ibis Step Normal 플레이 영상. 누르면 멈추고, 다시 누르면 재생합니다"></video></figure></div><p class="cap"><b>플레이 영상</b> — Ibis Step Normal의 끝부분부터 결과 화면까지입니다.</p></div>
 <div class="slide" data-label="곡 선택" data-thumb="images/axis7/songlist.jpg"><div class="stage "><figure><span class="lbl">구현 화면</span><img src="images/axis7/songlist.jpg" width="1280" height="720" alt="곡 선택 화면 구현" loading="lazy"></figure></div><p class="cap"><b>곡 선택</b> — 난이도 탭, 곡 목록, 하단 키 안내.</p></div>
 <div class="slide" data-label="커버 아트" data-thumb="images/axis7/cover_art.jpg"><div class="stage "><figure><span class="lbl">직접 제작</span><img src="images/axis7/cover_art.jpg" width="1280" height="720" alt="수록곡 5곡의 앨범 커버 아트" loading="lazy"></figure></div><p class="cap"><b>앨범 커버 아트 5종</b> — 위 줄은 Acrobatrapeze, Xanthium, Ibis Step, 아래 줄은 SKYCAT, 7ransition to 7wilight입니다. 수록곡마다 직접 만들었습니다.</p></div>
 <div class="slide" data-label="플레이" data-thumb="images/axis7/play.jpg"><div class="stage "><figure><span class="lbl">구현 화면</span><img src="images/axis7/play.jpg" width="1280" height="720" alt="플레이 화면 구현" loading="lazy"></figure></div><p class="cap"><b>플레이</b> — 7레인, 판정선, 키 입력 보드. 구현 화면에는 콤보, 판정, 정확도, 게이지가 표시됩니다.</p></div>
@@ -980,6 +984,29 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
       if(e.key==='ArrowRight'){show(step(1));e.preventDefault();}
     });
     show(0);
+  });
+})();
+
+/* 갤러리 영상: 누르거나 Enter·Space로 멈춤과 재생을 바꿈 */
+document.querySelectorAll('video.autoclip').forEach(function(v){
+  function toggle(){v.muted=true;if(v.paused){var r=v.play();if(r&&r.catch) r.catch(function(){});}else v.pause();}
+  v.addEventListener('click',toggle);
+  v.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){toggle();e.preventDefault();}});
+});
+
+/* 갤러리 영상: 화면에 보일 때만 소리 없이 재생. 직접 멈춘 영상은 다시 켜지 않음. '동작 줄이기' 설정과 상관없이 재생(2026-12-03 사용자 결정) */
+(function(){
+  if(!window.IntersectionObserver) return;
+  document.querySelectorAll('video.autoclip').forEach(function(v){
+    var seen=false,auto=false;
+    v.muted=true;
+    v.addEventListener('pause',function(){if(!auto&&seen) v.dataset.stopped='1';auto=false;});
+    v.addEventListener('play',function(){delete v.dataset.stopped;});
+    new IntersectionObserver(function(es){
+      seen=es[es.length-1].intersectionRatio>=0.5;
+      if(seen){if(!v.dataset.stopped){var r=v.play();if(r&&r.catch) r.catch(function(){});}}
+      else if(!v.paused){auto=true;v.pause();}
+    },{threshold:[0,0.5]}).observe(v);
   });
 })();
 
