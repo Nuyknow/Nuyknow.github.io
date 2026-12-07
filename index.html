@@ -6,8 +6,8 @@
 <title>박원균 | 게임 기획자 포트폴리오</title>
 <meta name="description" content="게임 기획자 박원균의 포트폴리오 — 레벨 디자인, 시스템 설계, UI/UX 기획">
 <style>
-:root{--bg:#fafaf8;--card:#fff;--text:#1d1d1f;--sub:#62626a;--line:#e6e6e2;--accent:#2b5cff;--soft:#eef2ff}
-@media (prefers-color-scheme:dark){:root{--bg:#141416;--card:#1c1c1f;--text:#f2f2f3;--sub:#a0a0a8;--line:#2c2c30;--accent:#7a9bff;--soft:#1f2433}}
+:root{--bg:#fafaf8;--card:#fff;--text:#1d1d1f;--sub:#62626a;--line:#e6e6e2;--accent:#3d4a85;--soft:#eef0f7}
+@media (prefers-color-scheme:dark){:root{--bg:#141416;--card:#1c1c1f;--text:#f2f2f3;--sub:#a0a0a8;--line:#2c2c30;--accent:#9aa6da;--soft:#1f2230}}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{font-family:"Pretendard","Noto Sans KR",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.75}
@@ -30,7 +30,6 @@ h4{font-size:15px;margin:22px 0 6px}
 .hero{padding-top:96px}
 .hero p{color:var(--sub);margin-top:18px;max-width:640px}
 .item{display:grid;grid-template-columns:190px minmax(0,1fr);gap:8px 28px;border-top:1px solid var(--line);padding:22px 0 6px}
-.item h4{margin:0;font-size:16px}
 .item .body>p:first-child{margin-top:0}
 .item .body p{margin:0 0 12px}
 .items{margin-top:4px}
@@ -53,7 +52,6 @@ h4{font-size:15px;margin:22px 0 6px}
 .item .body b{color:var(--text)}
 @media(max-width:700px){.item{grid-template-columns:minmax(0,1fr)}}
 .tag{display:inline-block;font-size:12px;line-height:1.5;padding:2px 9px;border-radius:99px;background:var(--soft);color:var(--accent);margin:8px 6px 0 0}
-.meta{font-size:13px;color:var(--sub);margin-bottom:6px}
 pre{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;font-size:13px;line-height:1.5;overflow-x:auto;color:var(--text);font-family:ui-monospace,Consolas,monospace}
 .note{background:var(--soft);border-radius:10px;padding:14px 18px;font-size:14px;color:var(--sub);margin:18px 0}
 .note b{color:var(--text)}
@@ -133,11 +131,11 @@ footer a.copy-mail:hover,footer a.copy-mail:focus-visible{text-decoration:underl
 .gal .prev{left:8px}.gal .next{right:8px}
 .thumbs{display:none}
 .gal.on.multi .thumbs{display:flex;align-items:flex-start;gap:6px;overflow-x:auto;padding:4px 0 6px;scrollbar-width:thin;margin-top:6px;min-height:82px}
-.thumbs button{flex:0 0 auto;width:104px;height:62px;border:2px solid transparent;border-radius:6px;padding:0;position:relative;overflow:hidden;background:#16161a;cursor:pointer;opacity:.62}
-.thumbs button:hover{opacity:1}
-.thumbs button.cur{border-color:var(--accent);opacity:1}
+.thumbs button{flex:0 0 auto;width:104px;height:62px;border:3px solid transparent;border-radius:6px;padding:0;position:relative;overflow:hidden;background:#16161a;cursor:pointer}
+.thumbs button:hover{border-color:var(--navysoft)}
+.thumbs button.cur{border-color:var(--navy)}
 .thumbs img{width:100%;height:100%;object-fit:cover;display:block}
-.thumbs span{position:absolute;left:0;right:0;bottom:0;font-size:11px;line-height:1.5;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.78));padding:8px 4px 1px;text-align:center}
+.thumbs span{position:absolute;left:0;right:0;bottom:0;font-size:11px;line-height:1.5;color:#fff;background:rgba(0,0,0,.6);padding:0 4px;text-align:center}
 @media(max-width:560px){
 #projects>.wrap{display:flex;flex-direction:column}
 #projects>.wrap>h2{order:-3}
@@ -148,16 +146,15 @@ footer a.copy-mail:hover,footer a.copy-mail:focus-visible{text-decoration:underl
 .stage.two::after,.stage.three::after{content:"밀어서 비교 ›";position:absolute;right:8px;bottom:8px;font-size:11px;color:#fff;background:rgba(0,0,0,.6);padding:1px 8px;border-radius:99px;pointer-events:none}
 }
 /* ---------- 디자인 정리: 가독성·위계 (2026-12-01) ---------- */
-:root{--body:color-mix(in srgb,var(--text) 90%,var(--bg));--chip:#f0f0ec;--chip-fg:#3d3d44;--imgbg:#ecece8}
-@media (prefers-color-scheme:dark){:root{--chip:#2a2a2e;--chip-fg:#d6d6da;--imgbg:#222226}}
+:root{--body:color-mix(in srgb,var(--text) 90%,var(--bg));--imgbg:#ecece8}
+@media (prefers-color-scheme:dark){:root{--imgbg:#222226}}
 /* A2 본문 색·크기 */
 .item .body p,.item ul.plain{font-size:15px}
 .item .body p,.item ul.plain,.item ul.plain li{color:var(--body)}
 .item .body p.scope,.item .scope{font-size:13px;color:var(--sub)}
 /* A1 라벨 칩 */
-.item p.lab>b:first-child{display:inline-block;font-size:12px;font-weight:700;line-height:1.6;padding:0 10px;border-radius:99px;margin-right:8px;background:var(--chip);color:var(--chip-fg);vertical-align:1px}
-.item p.lab.why>b:first-child{background:var(--soft);color:var(--accent)}
-.item .scope>b:first-child{display:inline-block;font-size:12px;font-weight:600;line-height:1.55;padding:0 8px;border:1px solid var(--line);border-radius:99px;margin-right:6px;color:var(--sub)}
+.item p.lab>b:first-child{display:block;margin:0 0 2px;font-size:14px;font-weight:700;color:var(--text)}
+.item .scope>b:first-child{margin-right:8px;font-weight:700;color:var(--sub)}
 /* A3 간격 리듬 */
 .item{padding:26px 0 10px}
 .item .body p{margin:0 0 14px}
@@ -176,14 +173,14 @@ footer a.copy-mail:hover,footer a.copy-mail:focus-visible{text-decoration:underl
 /* A7 이미지 줄 */
 .figs:not(.one) img{object-fit:contain;background:var(--imgbg)}
 @media(min-width:701px){.figs:not(.one) img{aspect-ratio:4/3}}
+/* 가로로 긴 층별 평면도는 위아래 빈칸 없이 */
+.figs.two.wide:not(.one) img{aspect-ratio:12/5}
 .figs.four:not(.one) img{aspect-ratio:16/10}
 .figs figure{position:relative}
 .figs figure::after{content:"확대";position:absolute;top:8px;right:8px;font-size:11px;line-height:1.5;color:#fff;background:rgba(0,0,0,.55);padding:0 8px;border-radius:99px;pointer-events:none;opacity:0;transition:opacity .15s}
 .figs figure:hover::after{opacity:1}
 @media(hover:none){.figs figure::after{opacity:.85}}
 /* A4 요약 문장·소제목 위계 */
-.item h4{font-size:17px;line-height:1.55}
-.item .body>p:first-child>b:only-child{font-size:17px;line-height:1.55}
 /* A5 소제목형 목록: 왼쪽 소제목, 오른쪽 설명 */
 .item ul.plain.kv{list-style:none;padding-left:0}
 .item ul.plain.kv li{display:grid;grid-template-columns:var(--kw,6em) minmax(0,1fr);column-gap:14px;margin-bottom:8px}
@@ -198,6 +195,8 @@ footer a.copy-mail:hover,footer a.copy-mail:focus-visible{text-decoration:underl
 .grp{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:700;letter-spacing:.04em;color:var(--accent);margin:34px 0 6px}
 .grp::after{content:"";flex:1;height:1px;background:var(--line)}
 .sec-title+.grp{margin-top:8px}
+/* 묶음 제목에 이미 선이 있어, 바로 아래 첫 항목의 선은 지운다 */
+.grp+.items>.item:first-child{border-top:0;padding-top:14px}
 /* 항목 소제목은 단어 단위로 줄바꿈 */
 .item h4{word-break:keep-all;overflow-wrap:anywhere}
 /* A8 하단 노트: 부록 느낌의 중립 박스 */
@@ -206,9 +205,7 @@ footer a.copy-mail:hover,footer a.copy-mail:focus-visible{text-decoration:underl
 .note b{color:var(--text)}
 /* 세로 배치: 항목 제목 아래로 요약·본문이 이어짐(글은 최대 폭 제한, 표·이미지는 전체 폭) */
 .item{display:block;padding:28px 0 10px}
-.item h4{font-size:19px;line-height:1.5;margin:0 0 10px}
 .item .body>p,.item .body>ul,.item .body>pre{max-width:740px}
-.item .body>p:first-child>b:only-child{font-size:16px;font-weight:600;line-height:1.6}
 /* B 첫인상: 이름·역할 칩·버튼, 첫 화면 압축 */
 .hero{padding:56px 0 36px}
 .hero h1{margin-top:14px}
@@ -238,7 +235,6 @@ footer a.copy-mail:hover,footer a.copy-mail:focus-visible{text-decoration:underl
 /* 세부 점검: 모바일 글자 크기, 터치 영역, 이미지 여백 */
 @media(max-width:700px){
 .figs figcaption,.spec th,.item .scope>b:first-child,.tag,h2 small,.sec-title small{font-size:13px}
-.item p.lab>b:first-child{font-size:13px}
 .stage .lbl,.figs figure::after,.stage.two::after,.stage.three::after{font-size:12px}
 .thumbs span{font-size:11.5px}
 .spec td small{font-size:12px}
@@ -328,6 +324,22 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 .pduty b{display:block;font-size:12px;color:var(--sub);margin-bottom:2px}
 .pduty ul{list-style:none;padding:0}
 @media(max-width:760px){.prow{grid-template-columns:minmax(0,1fr)}.prow img{width:100%;height:auto;aspect-ratio:280/132}.ptitle{padding:10px 14px}.ptitle p.pwhen{margin-top:8px}.pduty{margin:0;border-radius:0;padding:10px 14px 12px}}
+/* 넓은 화면: 큰 대표 이미지, 담당은 아래 한 줄 */
+@media(min-width:761px){
+.plist{gap:12px}
+.prow{grid-template-columns:minmax(280px,42%) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:24px}
+.prow img{grid-row:1/3;width:100%;height:100%;min-height:0;aspect-ratio:280/132}
+/* 좁아져서 잘릴 때 야옹이 로고가 오른쪽에 남게 */
+.prow[href="#thieflings"] img{object-position:78% center}
+.ptitle{grid-column:2;padding:22px 0 0}
+.prow h3{font-size:22px}
+.ptitle p{font-size:14px}
+.ptitle p.pwhen{margin-top:6px}
+.pduty{grid-column:2;align-self:end;display:flex;gap:14px;margin:12px 20px 18px 0;padding:12px 0 0;background:none;border-radius:0;border-top:1px solid var(--line);font-size:14px}
+.pduty b{flex:0 0 auto;margin:0;font-size:14px;line-height:1.5;color:var(--accent)}
+.pduty ul{display:flex;flex-wrap:wrap}
+.pduty li:not(:last-child)::after{content:",";margin-right:5px}
+}
 .pback,.pfoot{display:none}
 .tabs-on .pback{display:inline-block;margin-bottom:12px;padding:4px 0;font-size:14px;text-decoration:none}
 .tabs-on .pfoot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
@@ -369,6 +381,23 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 @media(min-width:900px){.hero-r{padding-top:8px}}
 @media(max-width:560px){.hero{padding-top:20px}.topgap{height:12px}nav .who a.home{gap:7px}nav .wrap>div:last-child a{margin-left:12px}}
 @media (prefers-color-scheme:dark){.topgap{background:#0c0f24}}
+/* 항목 머리 상자와 의도 막대 (이력서, 자기소개서와 같은 방식) */
+:root{--boxbg:#f2f4f9;--navy:#3d4a85;--navysoft:#c3c8de}
+@media (prefers-color-scheme:dark){:root{--boxbg:#1e2130;--navy:#9aa6da;--navysoft:#3d4468}}
+.item .ihead{max-width:760px;background:var(--boxbg);border-left:4px solid var(--navy);padding:14px 20px 15px;margin:0 0 18px}
+.item .ihead h4{margin:0;font-size:13px;font-weight:600;line-height:1.6;color:var(--sub)}
+.item .ihead p{margin:2px 0 0;font-size:17px;font-weight:700;line-height:1.55;word-break:keep-all;overflow-wrap:break-word}
+.item .wb{max-width:760px;border-left:4px solid var(--navysoft);padding:2px 0 2px 16px;margin:20px 0}
+.item .body>.wb:first-child{margin-top:0}
+.item .wb>:last-child{margin-bottom:0}
+.item .wb>ul>li:last-child{margin-bottom:0}
+.item .wb p.lab{margin:0 0 8px}
+.item .wb p.lab~p.lab{margin-top:18px}
+.item .wb p.lab>b:first-child{color:var(--navy)}
+.legend{display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:4px;font-size:13px}
+.legend span{white-space:nowrap}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:5px}
+@media(max-width:560px){#m-common .spec th,#m-common .spec td{padding:8px 6px;font-size:12.5px;word-break:keep-all}#m-common .spec td:first-child{white-space:normal;width:20%}}
 </style>
 </head>
 <body>
@@ -420,13 +449,8 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 <div class="slides">
 <div class="slide" data-label="플레이 영상" data-thumb="images/game/play_guard.jpg"><div class="stage"><figure><span class="lbl">플레이 영상</span><video class="autoclip" src="images/game/play_guard.mp4" poster="images/game/play_guard.jpg" width="1280" height="720" muted loop playsinline preload="none" tabindex="0" title="누르면 멈추고, 다시 누르면 재생합니다" aria-label="야옹이는 못말려 플레이 영상. 누르면 멈추고, 다시 누르면 재생합니다"></video></figure></div><p class="cap"><b>플레이 영상</b> — 중형 맵에서 수위가 지하 1층을 지나 1층으로 올라갑니다.</p></div>
 <div class="slide" data-label="소형 인게임" data-thumb="images/game/ingame_small.jpg"><div class="stage"><figure><span class="lbl">인게임 화면</span><img src="images/game/ingame_small.jpg" width="1280" height="720" alt="소형 맵 인게임 화면" loading="lazy"></figure></div><p class="cap"><b>소형 맵 인게임</b> — 1F의 책상과 책장이 놓인 방입니다.</p></div>
-<div class="slide" data-label="소형 1F" data-thumb="images/game/small_1f.png"><div class="stage "><figure><span class="lbl">구현 결과</span><img src="images/game/small_1f.png" width="1162" height="1184" alt="소형 맵 1층 구현 평면도" loading="lazy"></figure></div><p class="cap"><b>소형 맵 1F</b> — 구현 평면도입니다. 방 배치와 크기가 Figma 시안과 일치합니다.</p></div>
-<div class="slide" data-label="소형 2F" data-thumb="images/game/small_2f.png"><div class="stage "><figure><span class="lbl">구현 결과</span><img src="images/game/small_2f.png" width="1162" height="1184" alt="소형 맵 2층 구현 평면도" loading="lazy"></figure></div><p class="cap"><b>소형 맵 2F</b> — 구현 평면도입니다. 1F와 합쳐 복층 구조를 이룹니다.</p></div>
 <div class="slide" data-label="중형 인게임" data-thumb="images/game/ingame_medium.jpg"><div class="stage"><figure><span class="lbl">인게임 화면</span><img src="images/game/ingame_medium.jpg" width="1280" height="720" alt="중형 맵 인게임 화면" loading="lazy"></figure></div><p class="cap"><b>중형 맵 인게임</b> — 2F 난간에서 1F 중앙 홀을 내려다본 장면입니다.</p></div>
-<div class="slide" data-label="중형 B1" data-thumb="images/game/medium_b1.jpg"><div class="stage "><figure><span class="lbl">구현 결과</span><img src="images/game/medium_b1.jpg" width="1600" height="640" alt="중형 맵 지하 구현 평면도" loading="lazy"></figure></div><p class="cap"><b>중형 맵 B1</b> — 지하층 구현 평면도입니다. 전리품 슬롯 32개.</p></div>
-<div class="slide" data-label="중형 1F" data-thumb="images/game/medium_1f.jpg"><div class="stage "><figure><span class="lbl">구현 결과</span><img src="images/game/medium_1f.jpg" width="1600" height="640" alt="중형 맵 1층 구현 평면도" loading="lazy"></figure></div><p class="cap"><b>중형 맵 1F</b> — 구현 평면도(탑뷰)입니다. 전리품 슬롯 28개.</p></div>
-<div class="slide" data-label="중형 2F" data-thumb="images/game/medium_2f.jpg"><div class="stage "><figure><span class="lbl">구현 결과</span><img src="images/game/medium_2f.jpg" width="1600" height="640" alt="중형 맵 2층 구현 평면도" loading="lazy"></figure></div><p class="cap"><b>중형 맵 2F</b> — 구현 평면도입니다. 전리품 슬롯 30개.</p></div>
-<div class="slide" data-label="마트 인게임" data-thumb="images/game/ingame_large.jpg"><div class="stage two wide"><figure><span class="lbl">선반 통로</span><img src="images/game/ingame_large.jpg" width="1280" height="720" alt="마트 맵 선반 통로 인게임 화면" loading="lazy"></figure><figure><span class="lbl">창고 구역</span><img src="images/game/ingame_large2.jpg" width="1280" height="720" alt="마트 맵 창고 구역 인게임 화면" loading="lazy"></figure></div><p class="cap"><b>마트 맵 인게임</b> — 왼쪽은 구역 표지판이 걸린 선반 통로, 오른쪽은 철제 선반과 상자가 있는 창고 구역입니다.</p></div>
+<div class="slide" data-label="마트 인게임" data-thumb="images/game/ingame_large.jpg"><div class="stage"><figure><span class="lbl">인게임 화면</span><img src="images/game/ingame_large.jpg" width="1280" height="720" alt="마트 맵 선반 통로 인게임 화면" loading="lazy"></figure></div><p class="cap"><b>마트 맵 인게임</b> — 구역 표지판이 걸린 선반 통로입니다.</p></div>
 <div class="slide" data-label="퍼즐 실제 화면" data-thumb="images/game/puzzle_a_crop.jpg"><div class="stage three c24"><figure><span class="lbl">A 어려움 4×4</span><img src="images/game/puzzle_a_crop.jpg" width="540" height="668" alt="탈출 퍼즐 A 어려움 실제 화면" loading="lazy"></figure><figure><span class="lbl">B 쉬움 3×3</span><img src="images/game/puzzle_b_crop.jpg" width="540" height="668" alt="탈출 퍼즐 B 쉬움 실제 화면" loading="lazy"></figure><figure><span class="lbl">C 쉬움 3×3</span><img src="images/game/puzzle_c_crop.jpg" width="540" height="668" alt="탈출 퍼즐 C 쉬움 실제 화면" loading="lazy"></figure></div><p class="cap"><b>탈출 퍼즐 실제 화면</b> — 타일을 클릭하면 90° 회전합니다. A, B는 입구와 출구를 잇고, C는 레이저를 출구에 닿게 합니다. 공통 틀과 외형은 팀원 작업입니다.</p></div>
 <div class="slide" data-label="결과 창" data-thumb="images/game/result_final.jpg"><div class="stage two wide"><figure><span class="lbl">경기 결과(최종)</span><img src="images/game/result_final.jpg" width="1280" height="720" alt="최종 결과 창" loading="lazy"></figure><figure><span class="lbl">상세 기록(최종)</span><img src="images/game/result_detail.jpg" width="1280" height="720" alt="최종 상세 기록 팝업" loading="lazy"></figure></div><p class="cap"><b>결과 창 (최종 화면)</b> — 승패, 내 점수, MVP와 항목별 기록을 보여 줍니다. 외형 스킨은 팀원이 입혔습니다.</p></div>
 <div class="slide" data-label="감옥 방" data-thumb="images/game/prison.jpg"><div class="stage "><figure><span class="lbl">인게임 화면</span><img src="images/game/prison.jpg" width="1280" height="720" alt="감옥 방 수감 중 화면" loading="lazy"></figure></div><p class="cap"><b>감옥 방 (수감 중)</b> — 침대와 창살, 탈출 퍼즐 패널이 있는 감옥 방입니다. 초기 버전은 직접 제작했고, 이후 팀원이 통합하고 보정했습니다.</p></div>
@@ -437,11 +461,11 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 <figure class="capsule"><img src="images/game/title_capsule.jpg" width="960" height="540" alt="야옹이는 못말려 타이틀 이미지" loading="lazy"></figure>
 <p class="desc">수위 1명이 고양이 도둑 1~3명을 쫓는 1인칭 비대칭 멀티플레이 게임입니다.</p>
 <dl>
-<dt>기간</dt><dd>2026.09 ~ 11 (약 9주)</dd>
-<dt>인원</dt><dd>4인 (팀 도둑들)</dd>
-<dt>담당</dt><dd>레벨 디자인, 탈출 퍼즐 설계, BGM</dd>
+<dt>작업 기간</dt><dd>2026.09 ~ 11 (약 9주)</dd>
+<dt>참여 인원</dt><dd>4인 (팀 도둑들)</dd>
+<dt>담당 분야</dt><dd>레벨 디자인, 탈출 퍼즐 설계, BGM</dd>
 <dt>사용 도구</dt><dd>Figma, Unity, BandLab, Git/GitHub, Claude Code(AI)</dd>
-<dt>결과</dt><dd>설계한 소형, 중형, 마트 세 맵이 최종 게임에 수록되었습니다.</dd>
+<dt>작업 결과</dt><dd>설계한 소형, 중형, 마트 세 맵이 최종 게임에 수록되었습니다.</dd>
 </dl>
 </aside>
 </div>
@@ -449,48 +473,45 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 <div class="proj-body">
 <h3 class="sec-title first"><small>MY WORK</small>담당 작업</h3>
 <h4 class="grp">맵 설계</h4>
-<p class="meta" style="margin:0 0 6px">Figma 시안에서 구현까지 소형, 중형, 대형(마트) 세 맵을 설계하고 제작했습니다.</p>
 <div class="items">
-<div class="item" id="m-small"><h4>소형 맵</h4><div class="body">
-<p><b>문 없이 구성한 2층 구조의 맵입니다.</b></p>
+<div class="item" id="m-small"><div class="ihead"><h4>소형 맵</h4><p>문 없이 구성한 2층 구조의 맵입니다.</p></div><div class="body">
 <div class="figs two">
-<figure><img src="images/figma/small_1f.png" width="1400" height="1400" alt="소형 맵 1층 Figma 시안" loading="lazy"><figcaption><b>Figma 시안 1F</b> 스폰 위치, 수감실 자리(초기 설계), 계단, 전리품 등급을 표시했습니다.</figcaption></figure>
-<figure><img src="images/figma/small_2f.png" width="1000" height="1000" alt="소형 맵 2층 Figma 시안" loading="lazy"><figcaption><b>Figma 시안 2F</b></figcaption></figure>
+<figure><img src="images/figma/small_1f.png" width="1400" height="1400" alt="소형 맵 1층 Figma 시안" loading="lazy"><figcaption><b>Figma 시안 1F</b> 구역, 수감실 자리(초기 설계), 계단을 표시했습니다.</figcaption></figure>
+<figure><img src="images/game/small_1f.png" width="984" height="961" alt="소형 맵 1층 구현 평면도" loading="lazy"><figcaption><b>구현 평면도 1F</b> 방 배치와 크기가 Figma 시안과 일치합니다.</figcaption></figure>
 </div>
+<div class="figs two">
+<figure><img src="images/figma/small_2f.png" width="1400" height="1400" alt="소형 맵 2층 Figma 시안" loading="lazy"><figcaption><b>Figma 시안 2F</b></figcaption></figure>
+<figure><img src="images/game/small_2f.png" width="984" height="961" alt="소형 맵 2층 구현 평면도" loading="lazy"><figcaption><b>구현 평면도 2F</b></figcaption></figure>
+</div>
+<div class="wb">
 <p class="lab why"><b>의도</b> 순간적이고 빠른 움직임으로 상대를 따돌리거나 추격하는 <b>전술적인 플레이</b>를 기대했습니다.</p>
 <ul class="plain kv" style="--kw:8.4em">
 <li><b>문이 없는 구조</b><span>빠른 템포의 움직임을 기대한 만큼, 문이 플레이의 장애물이 되지 않도록 문 없이 구성했습니다.</span></li>
 <li><b>중앙 홀</b><span>1층과 2층이 뚜렷이 구분되도록 했습니다. 1층에서는 한쪽 계단에서 반대쪽 계단이 보입니다. 2층은 구조가 꺾여 보이지 않습니다. 그래서 중앙 홀에 있는 야옹이가 계단에 있는 수위의 시선을 피할 공간이 필요했습니다.</span></li>
 <li><b>규격</b><span>초기 맵을 돌아다녀 보니 가구를 놓고 나면 걸을 수 있는 면적이 생각보다 좁아, 방과 복도를 더 넓게 잡았습니다. 시작 스폰 방은 스폰 용도로만 쓰여 최소 규모(4m)로 뒀습니다.</span></li>
 </ul>
+</div>
 <p class="lab how"><b>과정</b></p>
 <ul class="plain">
 <li>시안을 먼저 그리면서 구역별 컨셉을 정했습니다. 이어 AI와 논의하며 준비된 에셋의 활용도 등을 고려해 오브젝트, 소품, 아이템 등장 슬롯의 배치를 설계했습니다. 그렇게 만든 도면을 확인한 뒤 AI를 통해 구현했고, 이후 점검과 조정을 진행했습니다.</li>
 <li>초기에는 캠핑을 막으려고 층마다 수감실을 두는 방향이었고, 최종 게임에서는 맵과 떨어진 별도의 감옥 방으로 바뀌었습니다.</li>
 </ul>
-<p class="lab"><b>점검 결과</b></p>
-<ul class="plain">
-<li>통로 최소 폭 0.86m 기준으로 점검한 결과, 통행 불가로 잘려 나간 영역이 없음</li>
-<li>전리품 슬롯 60개 모두 높이 1.25m 이하이고, 슬롯마다 서 있을 자리를 0.5㎡ 이상 확보함</li>
-</ul>
-<div class="figs two">
-<figure><img src="images/game/m2_pass_1f.png" width="900" height="971" alt="소형 맵 1층 통로 폭 분석 도면" loading="lazy"><figcaption><b>통로 폭 분석 1F</b> 틈 0.86m를 기준으로 막힌 곳, 빠듯한 곳, 한 명 통과, 여유 있는 곳을 색으로 나눴습니다.</figcaption></figure>
-<figure><img src="images/game/m2_loot_1f.png" width="900" height="964" alt="소형 맵 1층 전리품 슬롯 분포 도면" loading="lazy"><figcaption><b>전리품 슬롯 분포 1F</b> 슬롯에서 해제 지점까지 걸어서 걸리는 시간을 색으로 보여 줍니다.</figcaption></figure>
-</div>
 <p class="scope"><b>범위</b> <b>직접</b> Figma 시안, 구역 컨셉, 방과 복도 규격, 도면 확인과 조정. <b>AI 활용</b> 슬롯 배치 설계 논의, 배치/검증 도구와 씬 빌더 구현, 분석 도면 생성.</p>
 </div></div>
-<div class="item" id="m-medium"><h4>중형 맵</h4><div class="body">
-<p><b>B1, 1F, 2F 세 층을 고정 배치로 구성했습니다.</b></p>
-<ul class="plain kv" style="--kw:6.4em">
-<li><b>방 규격</b><span>한 변 8m, 다른 변 6~12m의 7종으로 정함. 최종 게임에서는 그중 5종(회전 포함)을 사용했고, 방은 43개(B1 16 / 1F 13 / 2F 14)</span></li>
-<li><b>문</b><span>모든 방에 문이 있음</span></li>
-<li><b>전리품 슬롯</b><span>90개(B1 32 / 1F 28 / 2F 30)로, 가장 큰 라운드가 필요로 하는 45개의 2배. 방 종류별 가중치는 두지 않고 층과 방 면적에 비례해 1~4개씩 배분</span></li>
-</ul>
-<div class="figs">
-<figure><img src="images/game/room_sizes_medium.png" width="773" height="710" alt="중형 맵 방 규격 7종" loading="lazy"><figcaption><b>방 규격 7종</b> 숫자는 칸 수(1칸 = 0.5m)입니다. 최종 게임에는 이 중 5종을 썼습니다.</figcaption></figure>
-<figure><img src="images/figma/medium_1f.png" width="1400" height="603" alt="중형 맵 1층 Figma 시안" loading="lazy"><figcaption><b>Figma 시안 1F</b> 가구와 전리품 위치까지 배치했습니다.</figcaption></figure>
-<figure><img src="images/game/medium_slots_1f.png" width="1600" height="640" alt="중형 맵 1층 전리품 슬롯 위치 도면" loading="lazy"><figcaption><b>전리품 슬롯 1F</b> 0.5m 격자 위에 가구(갈색)와 전리품 슬롯(빨간 점)을 표시했습니다.</figcaption></figure>
+<div class="item" id="m-medium"><div class="ihead"><h4>중형 맵</h4><p>B1, 1F, 2F 세 층을 고정 배치로 구성했습니다.</p></div><div class="body">
+<div class="figs two wide">
+<figure><img src="images/figma/medium_b1.png" width="1600" height="689" alt="중형 맵 지하 Figma 시안" loading="lazy"><figcaption><b>Figma 시안 B1</b> 가구와 전리품 위치까지 배치했습니다.</figcaption></figure>
+<figure><img src="images/game/medium_b1.jpg" width="1600" height="666" alt="중형 맵 지하 구현 평면도" loading="lazy"><figcaption><b>구현 평면도 B1</b></figcaption></figure>
 </div>
+<div class="figs two wide">
+<figure><img src="images/figma/medium_1f.png" width="1400" height="603" alt="중형 맵 1층 Figma 시안" loading="lazy"><figcaption><b>Figma 시안 1F</b></figcaption></figure>
+<figure><img src="images/game/medium_1f.jpg" width="1600" height="666" alt="중형 맵 1층 구현 평면도" loading="lazy"><figcaption><b>구현 평면도 1F</b></figcaption></figure>
+</div>
+<div class="figs two wide">
+<figure><img src="images/figma/medium_2f.png" width="1600" height="689" alt="중형 맵 2층 Figma 시안" loading="lazy"><figcaption><b>Figma 시안 2F</b></figcaption></figure>
+<figure><img src="images/game/medium_2f.jpg" width="1600" height="666" alt="중형 맵 2층 구현 평면도" loading="lazy"><figcaption><b>구현 평면도 2F</b></figcaption></figure>
+</div>
+<div class="wb">
 <p class="lab why"><b>의도</b> 층마다 복도 구조를 다르게 구성했습니다.</p>
 <ul class="plain kv" style="--kw:4.4em">
 <li><b>용어</b><span>순환형은 돌아서 제자리로 올 수 있는 고리 구조, 단일형은 고리 없이 한 줄이나 하나의 열린 공간으로 이어지는 구조입니다.</span></li>
@@ -499,6 +520,7 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 <li><b>B1</b><span>복도가 꺾이고 좁아지는 미로형 구조입니다.</span></li>
 <li><b>금고 방</b><span>금고 방 2곳은 전리품 슬롯을 3개로 고정해 선반 위 보상이 눈에 띄도록 했습니다. 금고실을 탐색하고도 보상을 하나도 챙기지 못하는 상황을 막고, 작더라도 보상을 가져가는 것이 자연스럽게 느껴지도록 했습니다.</span></li>
 </ul>
+</div>
 <p class="lab how"><b>과정</b></p>
 <ul class="plain">
 <li>방, 층 프리팹은 팀 프로젝트 시작 전(10월 초)부터 별도 프로젝트에서 작업했고, 공간 구성은 최종 게임에는 반영되지 않은 프로젝트 초기의 PvE 구도를 상정해 만들었습니다. 그래서 중형은 소형, 마트와 달리, 기대한 플레이 양상보다 공간 구성이 중심입니다.</li>
@@ -512,55 +534,74 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 </div>
 <p class="scope"><b>범위</b> <b>직접</b> 규격과 배치 기준, 층별 구성 선정. <b>AI 활용</b> 방 구성 초안 생성, 배치/검증 도구와 씬 빌더 구현.</p>
 </div></div>
-<div class="item" id="m-mart"><h4>마트 맵</h4><div class="body">
-<p><b>1층, 121m × 81m 규모의 대형 맵입니다.</b></p>
+<div class="item" id="m-mart"><div class="ihead"><h4>마트 맵</h4><p>1층, 121m × 81m 규모의 대형 맵입니다.</p></div><div class="body">
+<div class="figs two">
+<figure><img src="images/game/mart_plan_v3_s.jpg" width="1319" height="892" alt="마트 맵 구역 평면도" loading="lazy"><figcaption><b>Figma 시안</b> 직접 그렸고 242 × 162칸(1칸 = 0.5m)입니다. 평면도에는 수감실 3곳을 그렸습니다(초기 설계).</figcaption></figure>
+<figure><img src="images/game/mart_top.jpg" width="1600" height="1088" alt="마트 맵 구현 평면도" loading="lazy"><figcaption><b>구현 평면도</b></figcaption></figure>
+</div>
 <ul class="plain kv" style="--kw:5.4em">
 <li><b>판매 구역</b><span>진열대 통로와 푸드코트. 넓고 열린 공간에 진열대 같은 높은 구조물이 많습니다.</span></li>
 <li><b>직원 구역</b><span>사무실. 좁고 닫힌 공간에 책상 같은 낮은 구조물이 많습니다.</span></li>
-<li><b>통로 폭</b><span>선반 통로 2.2m, 교차 통로 2.4m</span></li>
 </ul>
+<div class="wb">
 <p class="lab why"><b>의도</b> 상대가 다음에 어느 공간으로 이동할지 예측하며 행동하는 <b>전략적인 플레이</b>를 기대했습니다.</p>
 <ul class="plain">
 <li><b>구역 간 차별성</b> 대형 마트다운 느낌을 주려고 구역마다 성격을 다르게 했습니다.</li>
 <li><b>수위와 야옹이 사이의 심리전</b> 야옹이에게 열린 공간(판매 구역)은 탐색이 피곤하지만 들켜도 도망치기 쉽고, 닫힌 공간(직원 구역)은 탐색이 빠르지만 들키면 도망치기 어렵습니다.</li>
 </ul>
+</div>
 <p class="lab how"><b>과정</b></p>
 <ul class="plain">
 <li>직접 그린 평면도(구역 배치)에서 출발했습니다.</li>
 </ul>
-<div class="figs one">
-<figure><img src="images/game/mart_plan_v3_s.jpg" width="1319" height="892" alt="마트 맵 구역 평면도" loading="lazy"><figcaption><b>구역 평면도</b> 직접 그렸고 242 × 162칸(1칸 = 0.5m)입니다. 평면도에는 수감실 3곳을 그렸습니다(초기 설계).</figcaption></figure>
-</div>
 <p class="scope"><b>범위</b> <b>직접</b> 구역 평면도, 구역 구성. <b>AI 활용</b> 배치/검증 도구와 씬 빌더 구현.</p>
 </div></div>
-<div class="item" id="m-common"><h4>맵 공통 기준</h4><div class="body">
-<p><b>세 맵에 공통으로 적용한 기준과 맵별 규격을 정리했습니다.</b></p>
+<div class="item" id="m-common"><div class="ihead"><h4>맵 공통 기준</h4><p>세 맵에 공통으로 적용한 기준과 맵별 규격을 정리했습니다.</p></div><div class="body">
 <div class="spec-wrap"><table class="spec">
 <thead><tr><th></th><th>소형</th><th>중형</th><th>마트</th></tr></thead>
 <tbody>
-<tr><td>층</td><td>2층</td><td>3층 (B1/1F/2F)</td><td>1층</td></tr>
-<tr><td>크기, 방</td><td>방 12, 10, 8m, 시작 스폰 방 4m</td><td>방 규격 7종 중 5종 사용 (한 변 8m, 다른 변 6~12m)</td><td>121m × 81m</td></tr>
-<tr><td>복도, 통로 폭</td><td>복도 4m</td><td>—</td><td>선반 통로 2.2m, 교차 통로 2.4m</td></tr>
-<tr><td>벽 두께</td><td>0.5m</td><td>0.5m</td><td>—</td></tr>
+<tr><td>층</td><td>2층 (1F&nbsp;/ 2F)</td><td>3층 (B1&nbsp;/ 1F&nbsp;/ 2F)</td><td>1층</td></tr>
+<tr><td>맵 크기</td><td>약 39 × 38m</td><td>약 91 × 36m</td><td>121 × 81m</td></tr>
+<tr><td>방 규격</td><td>한 변 12, 10, 8m, 시작 스폰 방 4m</td><td>7종 중 5종 사용 (한 변 8m, 다른 변 6~12m)</td><td>—</td></tr>
+<tr><td>복도, 통로 폭</td><td>4m</td><td>3~4m, 넓은 곳 약 6m</td><td>선반 통로 2.2~2.4m, 넓은 곳 약 3m, 직원 복도 4m</td></tr>
+<tr><td>벽 두께</td><td>0.5m</td><td>외곽과 복도 0.5m, 방 벽 약 0.35m</td><td>0.5m</td></tr>
 <tr><td>층고</td><td>4m</td><td>4m</td><td>천장 높이 6m</td></tr>
-<tr><td>통로 최소 폭 기준</td><td>0.86m 이상</td><td>0.86m 이상</td><td>—</td></tr>
-<tr><td>방 수</td><td>9개 (1F&nbsp;5 / 2F&nbsp;4)</td><td>43개 (B1&nbsp;16 / 1F&nbsp;13 / 2F&nbsp;14)</td><td>—</td></tr>
+<tr><td>통로 최소 폭 기준</td><td>0.86m 이상</td><td>0.86m 이상</td><td>0.86m 이상</td></tr>
+<tr><td>방, 구역 수</td><td>9개 (1F&nbsp;5 / 2F&nbsp;4)</td><td>43개 (B1&nbsp;16 / 1F&nbsp;13 / 2F&nbsp;14)</td><td>구역 27개 (손님&nbsp;18 / 직원&nbsp;9)</td></tr>
 <tr><td>전리품 슬롯</td><td>60개 (1F&nbsp;29 / 2F&nbsp;31)</td><td>90개 (B1&nbsp;32 / 1F&nbsp;28 / 2F&nbsp;30)</td><td>60개</td></tr>
 </tbody></table></div>
 <p class="scope">—는 따로 정한 기준을 적지 않은 칸입니다.</p>
 <ul class="plain kv" style="--kw:9.4em">
 <li><b>그리드</b><span>모든 맵은 1칸 = 0.5m 그리드로 시안을 작성했습니다.</span></li>
 <li><b>층 수를 다르게</b><span>맵 규모마다 층 수를 달리해, 플레이어가 맵마다 다른 환경에 놓인다고 느끼도록 했습니다.</span></li>
-<li><b>통로 폭</b><span>플레이어 캐릭터의 충돌 판정 캡슐은 반경이 0.35m입니다. 이 캐릭터가 지나갈 수 있도록 소형, 중형은 통로 폭 0.86m 이상을 확보했습니다. '플레이어가 이동하는 데 불편을 느끼지 않을 정도'를 AI와 논의해 정한 수치입니다.</span></li>
+<li><b>통로 폭</b><span>플레이어 캐릭터의 충돌 판정 캡슐은 반경이 0.35m입니다. 이 캐릭터가 지나갈 수 있도록 세 맵 모두 통로 폭 0.86m 이상을 기준으로 했습니다. '플레이어가 이동하는 데 불편을 느끼지 않을 정도'를 AI와 논의해 정한 수치입니다.</span></li>
 <li><b>전리품 높이</b><span>0.3~1.25m입니다. 바닥에는 두지 않았습니다. 위쪽은 야옹이가 서 있을 때 0.9m, 웅크리면 0.6m인 눈높이에서 닿는 범위를 기준으로 했고, 가구 오브젝트의 높이도 함께 고려했습니다.</span></li>
 <li><b>가구 윗면 위주</b><span>방 안의 전리품은 가구 윗면 위주로 두었습니다. 초기에는 바닥에도 두려 했으나, 바닥의 다른 소품과 구분하기 어렵다는 팀 내 의견을 받아 정했습니다.</span></li>
 </ul>
 </div></div>
+<div class="item" id="m-check"><div class="ihead"><h4>맵 점검</h4><p>세 맵의 통로 폭과 전리품 슬롯 분포를 도면으로 확인했습니다.</p></div><div class="body">
+<ul class="plain kv" style="--kw:6.4em">
+<li><b>통로 폭</b><span>0.86m를 기준으로 막힌 곳과 좁은 곳을 확인<span class="legend"><span><i style="background:#77c687"></i>여유 1.4m 이상</span><span><i style="background:#eed968"></i>한 명 통과 1.0~1.4m</span><span><i style="background:#f0a648"></i>빠듯함 0.86~1.0m</span><span><i style="background:#dc5050"></i>도달 불가</span></span></span></li>
+<li><b>전리품 슬롯</b><span>야옹이 시작 위치에서 걸리는 시간으로 분포를 확인. 시간은 걷기 / 쉬지 않고 달리기 순서<span class="legend"><span><i style="background:#59be6e"></i>10초 / 5초 미만</span><span><i style="background:#f0d746"></i>10~20초 / 5~10초</span><span><i style="background:#f5961e"></i>20~30초 / 10~15초</span><span><i style="background:#dc2828"></i>30초 / 15초 이상</span><span><i style="background:#5858f0"></i>시작 위치</span></span></span></li>
+</ul>
+<div class="figs two">
+<figure><img src="images/game/check_pass_small.png" width="1200" height="1163" alt="소형 맵 1층 통로 폭 분석 도면" loading="lazy"><figcaption><b>소형 통로 폭 1F</b></figcaption></figure>
+<figure><img src="images/game/check_loot_small.png" width="1200" height="1171" alt="소형 맵 1층 전리품 슬롯 분포 도면" loading="lazy"><figcaption><b>소형 전리품 슬롯 1F</b></figcaption></figure>
+</div>
+<div class="figs two wide">
+<figure><img src="images/game/check_pass_medium.png" width="1200" height="570" alt="중형 맵 1층 통로 폭 분석 도면" loading="lazy"><figcaption><b>중형 통로 폭 1F</b></figcaption></figure>
+<figure><img src="images/game/check_loot_medium.png" width="1200" height="570" alt="중형 맵 1층 전리품 슬롯 분포 도면" loading="lazy"><figcaption><b>중형 전리품 슬롯 1F</b></figcaption></figure>
+</div>
+<div class="figs two">
+<figure><img src="images/game/check_pass_mart.png" width="1200" height="805" alt="마트 맵 1층 통로 폭 분석 도면" loading="lazy"><figcaption><b>마트 통로 폭 1F</b></figcaption></figure>
+<figure><img src="images/game/check_loot_mart.png" width="1200" height="807" alt="마트 맵 1층 전리품 슬롯 분포 도면" loading="lazy"><figcaption><b>마트 전리품 슬롯 1F</b></figcaption></figure>
+</div>
+<p class="scope"><b>범위</b> <b>직접</b> 도면 확인과 조정. <b>AI 활용</b> 검증 도구 구현, 분석 도면 생성.</p>
+</div></div>
 </div>
 <h4 class="grp">퍼즐, 사운드</h4>
 <div class="items">
-<div class="item" id="m-puzzle"><h4>탈출 퍼즐 3종</h4><div class="body">
-<p><b>감옥 탈출 퍼즐 A, B, C 3종을 직접 설계했습니다.</b></p>
+<div class="item" id="m-puzzle"><div class="ihead"><h4>탈출 퍼즐 3종</h4><p>감옥 탈출 퍼즐 A, B, C 3종을 직접 설계했습니다.</p></div><div class="body">
 <ul class="plain kv" style="--kw:3.4em">
 <li><b>공통</b><span>세 퍼즐 모두 패널을 클릭해 돌려 입구와 출구를 잇는 같은 방식이고, 쉬움 3×3, 어려움 4×4가 있습니다.</span></li>
 <li><b>A</b><span>십자와 곡선 2종 타일로, 검은 길을 입구에서 출구까지 잇습니다.</span></li>
@@ -571,13 +612,17 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 <figure><img src="images/figma/escape_puzzle.png" width="661" height="780" alt="감옥 탈출 퍼즐 A, B, C 등장 예시(Figma 시안)" loading="lazy"><figcaption><b>퍼즐별 등장 예시</b> 쉬움 3×3, 어려움 4×4</figcaption></figure>
 <figure><img src="images/figma/escape_tiles.png" width="1280" height="1152" alt="퍼즐별 타일 구성(Figma 시안)" loading="lazy" style="background:#fff"><figcaption><b>타일 구성</b> A 2종, B 7종, C 2종(거울 칸, 통로 칸)</figcaption></figure>
 </div>
+<div class="wb">
 <p class="lab why"><b>의도</b> 조작은 단순하고 일관되게 두고, 퍼즐마다 새로움을 느끼도록 했습니다. 같은 퍼즐이 반복되는 지루함과, 퍼즐을 풀지 못해 플레이가 멈추는 상황을 막으려 했습니다.</p>
+</div>
 <p class="lab how"><b>과정</b> 처음에는 퍼즐이 A, B 두 종이었는데, 플레이테스트에서 미니게임이 더 있었으면 좋겠다는 응답이 있어 C를 추가했습니다.</p>
 <p class="scope"><b>범위</b> 시안은 Figma에서 설계했고, 초기 화면과 패널 프리팹은 AI를 활용해 구현했습니다. 이후 외형과 공통 틀은 팀원이 맡았습니다.</p>
 </div></div>
-<div class="item" id="m-bgm"><h4>타이틀, 결과 BGM</h4><div class="body">
-<p><b>타이틀 곡(인트로 → 루프)과 결과 창에서 재생되는 곡을 BandLab에서 직접 작곡해 게임에 삽입했습니다.</b></p>
-<p><b>의도</b> 경쾌한 파티 게임의 플레이 분위기와, 동물 캐릭터가 사는 마을 게임의 친근한 분위기를 떠올리며 만들었습니다. 가볍고 밝은 곡에, 주인공이 고양이라는 점에서 동물 캐릭터를 연상시키는 느낌을 더했습니다.</p>
+<div class="item" id="m-bgm"><div class="ihead"><h4>타이틀, 결과 BGM</h4><p>타이틀과 결과 창의 곡을 직접 작곡해 적용했습니다.</p></div><div class="body">
+<p>BandLab으로 두 곡을 만들었고, 타이틀 곡은 인트로 뒤에 루프합니다.</p>
+<div class="wb">
+<p class="lab why"><b>의도</b> 경쾌한 파티 게임의 플레이 분위기와, 동물 캐릭터가 사는 마을 게임의 친근한 분위기를 떠올리며 만들었습니다. 가볍고 밝은 곡에, 주인공이 고양이라는 점에서 동물 캐릭터를 연상시키는 느낌을 더했습니다.</p>
+</div>
 <div class="figs one">
 <figure><img src="images/game/bgm_bandlab.jpg" width="1400" height="682" alt="BandLab 작업 화면 — 타이틀 곡" loading="lazy"><figcaption>BandLab 작업 화면 — 타이틀 곡 'Thieflings!! Main Theme'. 132 BPM, 4/4박자.</figcaption></figure>
 </div>
@@ -591,8 +636,7 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 
 <h3 class="sec-title"><small>MORE WORK</small>그 밖의 작업</h3>
 <div class="items">
-<div class="item"><h4>결과 창과 라운드 HUD</h4><div class="body">
-<p><b>결과 창과 라운드 HUD의 와이어프레임을 Figma에서 그렸습니다.</b></p>
+<div class="item"><div class="ihead"><h4>결과 창과 라운드 HUD</h4><p>결과 창과 라운드 HUD의 와이어프레임을 Figma에서 그렸습니다.</p></div><div class="body">
 <ul class="plain kv" style="--kw:7.4em">
 <li><b>결과 창</b><span>종료 발표, 승패, 점수표, 개인 결과</span></li>
 <li><b>라운드 HUD</b><span>남은 시간, 역할, 관문 안내, 위험 표시</span></li>
@@ -601,10 +645,12 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 <figure><img src="images/game/ui_result.jpg" width="1280" height="720" alt="결과 창 시안(초기 와이어프레임)" loading="lazy"><figcaption><b>결과 창 시안</b> 초기 와이어프레임. 최종 화면은 이 시안과 다릅니다.</figcaption></figure>
 <figure><img src="images/game/ui_hud.jpg" width="1280" height="720" alt="라운드 HUD 시안(초기 와이어프레임)" loading="lazy"><figcaption><b>라운드 HUD 시안</b> 초기 와이어프레임. 남은 시간 상자는 최종 게임에도 이어졌습니다.</figcaption></figure>
 </div>
+<div class="wb">
 <p class="lab why"><b>의도</b> PvP에서 가장 중요한 것은 승패라고 보고, 결과 창은 플레이어 본인의 결과를 먼저 보여 주도록 구상했습니다. 승패, 개인 점수, MVP 여부 순으로 이어지도록 했습니다.</p>
+</div>
 <p class="scope"><b>범위</b> 구성과 기능은 AI를 활용해 구현했고, 이후 팀원이 확장했습니다. 외형 스킨은 팀원 작업입니다.</p>
 </div></div>
-<div class="item"><h4>감옥 방, UI 문구, 튜토리얼</h4><div class="body">
+<div class="item"><div class="ihead"><h4>감옥 방, UI 문구, 튜토리얼</h4></div><div class="body">
 <ul class="plain kv" style="--kw:8.4em">
 <li><b>감옥 방</b><span>독립 감옥 방 씬의 초기 버전을 만들었습니다. 최종 게임에서 잡힌 야옹이는 맵과 떨어진 별도의 감옥 방으로 이동해 탈출 퍼즐을 풀고 돌아옵니다.</span></li>
 <li><b>UI 안내 문구</b><span>플레이어가 상황을 이해하도록 돕는 UI 문구를 다듬었습니다. 영어로 남은 UI 문자열을 한글 용어로 통일했고, 첫 실행 안내, 아이템전 가이드, 포획 감점 표시 등의 문구를 작성했습니다.</span></li>
@@ -646,20 +692,20 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 <figure class="capsule"><img src="images/chess/title.jpg" width="1280" height="720" alt="Clown to Crown 타이틀 화면" loading="lazy"></figure>
 <p class="desc">체스와 고전 퍼즐 '나이트의 여행'을 모티브로 한 2D 퍼즐입니다. 매 턴 기물을 골라 캐릭터에 그 기물의 규칙을 적용해 한 번 움직이고, 보드의 왕관을 모두 모으면 클리어합니다.</p>
 <dl>
-<dt>기간</dt><dd>2026.09 (약 2주)</dd>
-<dt>인원</dt><dd>1인</dd>
-<dt>담당</dt><dd>시스템 설계, 레벨 디자인</dd>
+<dt>작업 기간</dt><dd>2026.09 (약 2주)</dd>
+<dt>참여 인원</dt><dd>1인</dd>
+<dt>담당 분야</dt><dd>시스템 설계, 레벨 디자인</dd>
 <dt>사용 도구</dt><dd>Unity, Excel/CSV, Git/GitHub, Claude Code(AI)</dd>
-<dt>결과</dt><dd>스테이지 32개, 월드 맵, 진행 저장이 들어 있습니다.</dd>
+<dt>작업 결과</dt><dd>스테이지 32개, 월드 맵, 진행 저장이 들어 있습니다.</dd>
 </dl>
 </aside>
 </div>
 
 <div class="proj-body">
 <h3 class="sec-title first"><small>MY WORK</small>담당 작업</h3>
+<h4 class="grp">규칙</h4>
 <div class="items">
-<div class="item"><h4>규칙 설계</h4><div class="body">
-<p><b>6종 기물의 규칙을 하나의 턴 구조로 묶고, 칸 상태 3가지를 더해 퍼즐 규칙을 설계했습니다.</b></p>
+<div class="item"><div class="ihead"><h4>규칙 설계</h4><p>6종 기물의 규칙을 하나의 턴 구조로 묶고, 칸 상태 3가지를 더해 퍼즐 규칙을 설계했습니다.</p></div><div class="body">
 <ul class="plain kv" style="--kw:4.4em">
 <li><b>기물</b><span>폰, 나이트, 비숍, 룩, 퀸, 킹 6종의 규칙</span></li>
 <li><b>턴 구조</b><span>선택 → 규칙 적용 → 1회 이동 → 해제로 진행합니다. 기물마다 스테이지별 선택 가능 횟수를 제한해 퍼즐의 변수로 씁니다.</span></li>
@@ -667,6 +713,7 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 <li><b>적 기물</b><span>스테이지에 미리 배치되어 있고 스스로 이동하지 않습니다. 도착한 칸이 적 기물의 공격 범위이면 실패하고, 적 기물이 있는 칸에 도착하면 그 기물을 잡을 수 있습니다.</span></li>
 <li><b>클리어</b><span>보드의 모든 왕관을 얻으면 클리어합니다. 왕관은 그 칸에 도착해야 얻습니다.</span></li>
 </ul>
+<div class="wb">
 <p class="lab why"><b>의도</b></p>
 <ul class="plain">
 <li>체스에서 전술적으로 중요한 요소를 '기물'과 '칸'으로 보고, 기물은 플레이어 캐릭터와 행마법 적용으로, 칸은 칸 상태로 반영했습니다.</li>
@@ -679,6 +726,7 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 <li>적 기물이 공격하는 칸은 화면에 표시하지 않아, 플레이어가 머릿속으로 생각하는 과정에 더 몰입할 수 있도록 했습니다.</li>
 <li>적 기물을 잡으면 보드 위 칸의 상황이 바뀌어, 한정된 그리드 안에서도 플레이어가 다양한 상황을 만나게 하려 했습니다.</li>
 </ul>
+</div>
 <p class="lab"><b>제목과 캐릭터</b></p>
 <ul class="plain">
 <li>중세 사회에서 광대의 위치는 낮고 왕(왕관)의 위치는 높아서, 광대가 왕관을 모으며 퍼즐을 푸는 과정이 플레이어 캐릭터가 성장하는 감각을 줄 수 있다고 보았습니다.</li>
@@ -687,8 +735,8 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 </ul>
 <p class="scope"><b>범위</b> 규칙은 AI와 논의하며 설계했고, 구현은 AI(Claude Code)를 활용했습니다.</p>
 </div></div>
-<div class="item"><h4>규칙 판정 원칙</h4><div class="body">
-<p><b>기물 상태가 매 턴 선택 → 규칙 적용 → 1회 이동 → 해제로 반복되는 구조라서, 이동 이력은 되도록 추적하지 않고 현재 위치를 기준으로 판정하도록 설계했습니다.</b></p>
+<div class="item"><div class="ihead"><h4>규칙 판정 원칙</h4><p>이동 이력 대신 현재 위치를 기준으로 판정하도록 설계했습니다.</p></div><div class="body">
+<p>기물 상태가 매 턴 선택 → 규칙 적용 → 1회 이동 → 해제로 반복되는 구조라서, 이동 이력은 되도록 추적하지 않았습니다.</p>
 <ul class="plain">
 <li><b>위치 기준 판정</b> 캐슬링, 앙파상, 폰의 2칸 전진을 캐릭터와 오브젝트의 현재 위치로 판정합니다. 조건이 더 붙는 것은 두 가지입니다. 캐슬링은 킹 상태로 이동한 적이 없어야 하고, 앙파상은 스테이지 첫 턴에만 됩니다.</li>
 <li><b>50수 규칙, 3회 동형 반복</b> 구현하지 않기로 결정했습니다. 퍼즐에 필요 없다고 판단했습니다.</li>
@@ -699,8 +747,10 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 <li>이력을 쓰지 않는 대신 생기는 허점을 Ex 스테이지를 만들다 발견했습니다. 킹 상태로 이동했다가 다시 처음 자리(e파일)로 돌아오면 "안 움직인 것"으로 인정되어 캐슬링이 잘못 성립했고, 킹 상태로 실제 이동했는지를 따로 추적하도록 고쳤습니다.</li>
 </ul>
 </div></div>
-<div class="item"><h4>스테이지 32개</h4><div class="body">
-<p><b>구간마다 새 기물을 하나씩 소개하고 응용 스테이지로 확장했습니다.</b></p>
+</div>
+<h4 class="grp">스테이지</h4>
+<div class="items">
+<div class="item"><div class="ihead"><h4>스테이지 32개</h4><p>구간마다 새 기물을 하나씩 소개하고 응용 스테이지로 확장했습니다.</p></div><div class="body">
 <ul class="plain kv" style="--kw:3.4em">
 <li><b>구성</b><span>일반 스테이지 26개(6구간), Ex 스테이지 5개, 최종 올피스 스테이지 X-X 1개</span></li>
 </ul>
@@ -715,6 +765,7 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 <tr><td>6</td><td>킹</td><td><i>A King → WalKing → Walking and Walking</i></td><td><i>It's Not a Bug...3</i> (캐슬링)</td></tr>
 <tr><td>X</td><td>올피스</td><td><i>All Piece Orchestral (X-X)</i></td><td>—</td></tr>
 </tbody></table></div>
+<div class="wb">
 <p class="lab why"><b>의도</b></p>
 <ul class="plain">
 <li>체스 규칙을 모르는 사람도 할 수 있도록 행마 규칙을 하나씩 알려 주는 순서입니다. 예를 들어 폰은 한 칸 전진 스테이지(1-1)를 먼저, 그다음 시작 줄에서 두 칸 전진하는 스테이지(1-2)를 냅니다.</li>
@@ -722,6 +773,7 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 <li>Ex 스테이지 중 3구간의 "Infiltration"은 특정한 소재 없이, 조금 더 어려운 난이도의 스테이지로 구성하려 했습니다.</li>
 <li>Ex 스테이지에는 패러디와 밈 같은 유머 요소도 넣어, 규칙과는 별개의 소소한 재미를 주려 했습니다.</li>
 </ul>
+</div>
 <p class="lab how"><b>과정</b></p>
 <ul class="plain">
 <li>스테이지를 만들기 전에 스테이지마다 알려 줄 행마 정보를 엑셀 목록으로 정리하기 시작했습니다. 3구간까지 작성했습니다. 예를 들어 1-1은 폰의 행마법, 2-2는 장애물을 넘는 나이트의 행마법입니다.</li>
@@ -729,8 +781,7 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 </ul>
 <p class="scope"><b>범위</b> 스테이지를 제작하는 방법은 AI가 제안했고, 그 방법을 따라 각 스테이지를 직접 설계했습니다.</p>
 </div></div>
-<div class="item"><h4>스테이지 데이터 형식</h4><div class="body">
-<p><b>스테이지를 엑셀(CSV)의 텍스트 그리드로 작성합니다. 보이는 위치가 곧 좌표입니다.</b></p>
+<div class="item"><div class="ihead"><h4>스테이지 데이터 형식</h4><p>스테이지를 엑셀(CSV)의 텍스트 그리드로 작성합니다. 보이는 위치가 곧 좌표입니다.</p></div><div class="body">
 <p class="lab how"><b>과정</b></p>
 <ul class="plain">
 <li>스테이지는 처음에는 PPTX로 만들었는데, AI가 좌표를 잘못 읽었고 변경 내역도 git으로 볼 수 없었습니다. 보이는 위치가 곧 좌표가 되는 텍스트 그리드(CSV)로 바꿔 좌표를 잘못 읽는 문제를 없앴습니다.</li>
@@ -749,31 +800,33 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 .  .  .  @  .  .  .  .      @ = 플레이어
 .  .  .  .  .  .  .  .</pre>
 </div></div>
-<div class="item"><h4>월드 맵과 진행 구조</h4><div class="body">
-<p><b>스테이지를 고르는 월드 맵과 해금 구조, 진행 저장을 만들었습니다.</b></p>
+<div class="item"><div class="ihead"><h4>월드 맵과 진행 구조</h4><p>스테이지를 고르는 월드 맵과 해금 구조, 진행 저장을 만들었습니다.</p></div><div class="body">
 <ul class="plain kv" style="--kw:5.4em">
 <li><b>해금</b><span>첫 스테이지는 처음부터 열려 있고, 상하좌우로 인접한 스테이지를 하나라도 클리어하면 열립니다. 대각선은 인접으로 보지 않습니다.</span></li>
 <li><b>진행 저장</b><span>클리어한 스테이지가 기기에 저장되어 다음 실행에도 유지됩니다.</span></li>
 </ul>
+<div class="wb">
 <p class="lab why"><b>의도</b></p>
 <ul class="plain">
 <li>초반에는 정해진 순서대로 스테이지를 플레이하면서 게임의 규칙에 적응하도록 했습니다.</li>
 <li>갈림길이 나오는 구간에서는 플레이어가 모든 스테이지를 차근차근 시도하거나, 넘어갈 수 있는 곳은 넘어가 빠르게 후반부 스테이지에 도달하는 것 중에서 고를 수 있게 했습니다.</li>
 </ul>
+</div>
 </div></div>
 </div>
 
 <h3 class="sec-title"><small>MORE WORK</small>그 밖의 작업</h3>
 <div class="items">
-<div class="item"><h4>UI, 그래픽 제작</h4><div class="body">
-<p><b>타이틀 로고, 마우스 아이콘, 손그림 안내, 화면 전환 프레임을 직접 만들었습니다.</b></p>
+<div class="item"><div class="ihead"><h4>UI, 그래픽 제작</h4><p>타이틀 로고, 마우스 아이콘, 손그림 안내, 화면 전환 프레임을 직접 만들었습니다.</p></div><div class="body">
 <ul class="plain kv" style="--kw:13.4em">
 <li><b>타이틀 로고, 마우스 아이콘</b><span>타이틀 화면</span></li>
 <li><b>손그림 안내</b><span>1-1 스테이지의 기물 선택, 칸 선택 안내</span></li>
 <li><b>화면 전환 프레임</b><span>스테이지에 들어갈 때의 화면 전환 연출</span></li>
 <li><b>도구</b><span>Figma, 그림판</span></li>
 </ul>
+<div class="wb">
 <p class="lab why"><b>의도</b> 게임이 단순한 형태의 그래픽과 화면 위주라서, 스톱모션 같은 연출이나 손그림 같은 요소도 어울릴 수 있다고 보았습니다.</p>
+</div>
 </div></div>
 </div>
 
@@ -809,20 +862,20 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 <figure class="capsule"><img src="images/axis7/title.jpg" width="960" height="540" alt="AXIS7 타이틀 화면" loading="lazy"></figure>
 <p class="desc">6키에 중앙 스페이스 레인을 더한 7레인 구조의 PC 리듬게임입니다.</p>
 <dl>
-<dt>기간</dt><dd>2026.07 ~ 08 (약 3주)</dd>
-<dt>인원</dt><dd>2인 (팀 7emp0)</dd>
-<dt>담당</dt><dd>UI/UX 기획, 채보 제작, 사운드, 로고, 커버 아트</dd>
+<dt>작업 기간</dt><dd>2026.07 ~ 08 (약 3주)</dd>
+<dt>참여 인원</dt><dd>2인 (팀 7emp0)</dd>
+<dt>담당 분야</dt><dd>UI/UX 기획, 채보 제작, 사운드, 로고, 커버 아트</dd>
 <dt>사용 도구</dt><dd>Figma, BandLab, ibis&nbsp;Paint&nbsp;X, 채보&nbsp;편집기(팀원&nbsp;제작), Git/GitHub</dd>
-<dt>결과</dt><dd>수록곡 5곡과 채보 13개로 NAN 2026에 제출했습니다.</dd>
+<dt>작업 결과</dt><dd>수록곡 5곡과 채보 13개로 NAN 2026에 제출했습니다.</dd>
 </dl>
 </aside>
 </div>
 
 <div class="proj-body">
 <h3 class="sec-title first"><small>MY WORK</small>담당 작업</h3>
+<h4 class="grp">화면 기획</h4>
 <div class="items">
-<div class="item"><h4>UI/UX 기획</h4><div class="body">
-<p><b>타이틀, 곡 선택, 플레이, 결과, 설정, 게임 오버, 일시정지 7종 화면을 기획하고 Figma 목업으로 공유했습니다.</b></p>
+<div class="item"><div class="ihead"><h4>UI/UX 기획</h4><p>타이틀, 곡 선택, 플레이, 결과, 설정, 게임 오버, 일시정지 7종 화면을 기획하고 Figma 목업으로 공유했습니다.</p></div><div class="body">
 <div class="spec-wrap"><table class="spec">
 <thead><tr><th>화면</th><th>구성</th></tr></thead>
 <tbody>
@@ -862,8 +915,7 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 </div>
 <p class="scope">Figma 목업 7종입니다.</p>
 </div></div>
-<div class="item"><h4>판정선 조절 범위</h4><div class="body">
-<p><b>팀원이 기획한 판정선 위치 조절 기능에서, 조절 범위를 정했습니다.</b></p>
+<div class="item"><div class="ihead"><h4>판정선 조절 범위</h4><p>팀원이 기획한 판정선 위치 조절 기능에서, 조절 범위를 정했습니다.</p></div><div class="body">
 <ul class="plain">
 <li>플레이어마다 다른 체감과 환경에 맞춰 플레이할 수 있게 하려는 기능입니다.</li>
 <li>적절하다고 본 위치를 기본값으로 잡고, 기어 하단 아래로는 내릴 수 없어 가장 낮출 수 있는 지점을 확인한 뒤, 올리는 폭도 내리는 폭과 같게 했습니다.</li>
@@ -882,8 +934,10 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 </div>
 <p class="scope">세 상태에서 판정선과 그 아래를 가리는 판의 위치를 Figma 시안으로 정했습니다. Y값은 1920×1080 화면 기준 좌표입니다.</p>
 </div></div>
-<div class="item"><h4>채보</h4><div class="body">
-<p><b>수록곡별 채보 설계 방향을 세우고, 4곡의 채보(노트 패턴) 11개를 제작했습니다.</b></p>
+</div>
+<h4 class="grp">음악</h4>
+<div class="items">
+<div class="item"><div class="ihead"><h4>채보</h4><p>수록곡별 채보 설계 방향을 세우고, 4곡의 채보(노트 패턴) 11개를 제작했습니다.</p></div><div class="body">
 <ul class="plain kv" style="--kw:3.4em">
 <li><b>분량</b><span>5곡에서 채보 13개입니다. Xanthium은 마감에 맞춰 Hard만 있습니다.</span></li>
 <li><b>제작</b><span>직접 만든 것은 Acrobatrapeze, Ibis Step, SKYCAT의 Easy/Normal/Hard와 7ransition to 7wilight의 Easy/Normal(11개)입니다. Xanthium Hard와 7ransition to 7wilight Hard는 팀원이 작업했습니다.</span></li>
@@ -907,15 +961,16 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 <div class="dens-row"><span class="dn">SKYCAT</span><span class="db"><span class="b e" style="--p:15.8"><i></i><em>1.9</em></span><span class="b n" style="--p:31.7"><i></i><em>3.8</em></span><span class="b h" style="--p:66.7"><i></i><em>8.0</em></span></span></div>
 <div class="dens-row"><span class="dn">7ransition to 7wilight</span><span class="db"><span class="b e" style="--p:20.8"><i></i><em>2.5</em></span><span class="b n" style="--p:47.5"><i></i><em>5.7</em></span><span class="b h" style="--p:100"><i></i><em>12.0*</em></span></span></div>
 </div>
+<div class="wb">
 <p class="lab why"><b>의도</b></p>
 <ul class="plain">
 <li>패턴 모양과 노트 밀도를 중심으로 난이도를 조절했습니다.</li>
 <li><b>낮은 난이도</b> 한 번에 나오는 레인 수를 적게 하고 16비트 간격을 자제했습니다.</li>
 <li><b>높은 난이도</b> 동시에 여러 레인에 노트를 두고 16비트, 24비트 같은 빠른 템포도 썼습니다.</li>
 </ul>
+</div>
 </div></div>
-<div class="item"><h4>사운드</h4><div class="body">
-<p><b>BandLab에서 수록곡 5곡을 모두 직접 작곡하고, 효과음도 만들었습니다.</b></p>
+<div class="item"><div class="ihead"><h4>사운드</h4><p>BandLab에서 수록곡 5곡을 모두 직접 작곡하고, 효과음도 만들었습니다.</p></div><div class="body">
 <ul class="plain kv" style="--kw:3.4em">
 <li><b>효과음</b><span>BandLab의 악기 소리로 만들었습니다.</span></li>
 </ul>
@@ -928,8 +983,10 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 <li><a href="https://drive.google.com/file/d/1SfP0aR6TXZtLrq9VPBASrxsdpLD9MnGu/view" target="_blank" rel="noopener">7ransition to 7wilight</a></li>
 </ul>
 </div></div>
-<div class="item"><h4>로고와 커버 아트</h4><div class="body">
-<p><b>AXIS7 로고와 5곡의 앨범 커버 아트를 직접 만들었습니다.</b></p>
+</div>
+<h4 class="grp">아트</h4>
+<div class="items">
+<div class="item"><div class="ihead"><h4>로고와 커버 아트</h4><p>AXIS7 로고와 5곡의 앨범 커버 아트를 직접 만들었습니다.</p></div><div class="body">
 <ul class="plain kv" style="--kw:5.4em">
 <li><b>로고</b><span>타이틀 화면에 쓰입니다.</span></li>
 <li><b>커버 아트</b><span>곡 선택, 플레이, 결과 화면에 쓰입니다. 그림은 ibis Paint X로 그렸습니다.</span></li>
