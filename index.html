@@ -454,7 +454,6 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 <div class="slide" data-label="중형 인게임" data-thumb="images/game/ingame_medium.jpg"><div class="stage"><figure><span class="lbl">인게임 화면</span><img src="images/game/ingame_medium.jpg" width="1280" height="720" alt="중형 맵 인게임 화면" loading="lazy"></figure></div><p class="cap">중형 맵, 2F에서 내려다본 중앙 홀</p></div>
 <div class="slide" data-label="마트 인게임" data-thumb="images/game/ingame_large.jpg"><div class="stage"><figure><span class="lbl">인게임 화면</span><img src="images/game/ingame_large.jpg" width="1280" height="720" alt="마트 맵 선반 통로 인게임 화면" loading="lazy"></figure></div><p class="cap">마트 맵 선반 통로</p></div>
 <div class="slide" data-label="퍼즐 실제 화면" data-thumb="images/game/puzzle_a_crop.jpg"><div class="stage three c24"><figure><span class="lbl">A 어려움 4×4</span><img src="images/game/puzzle_a_crop.jpg" width="540" height="668" alt="탈출 퍼즐 A 어려움 실제 화면" loading="lazy"></figure><figure><span class="lbl">B 쉬움 3×3</span><img src="images/game/puzzle_b_crop.jpg" width="540" height="668" alt="탈출 퍼즐 B 쉬움 실제 화면" loading="lazy"></figure><figure><span class="lbl">C 쉬움 3×3</span><img src="images/game/puzzle_c_crop.jpg" width="540" height="668" alt="탈출 퍼즐 C 쉬움 실제 화면" loading="lazy"></figure></div><p class="cap">탈출 퍼즐 A, B, C</p></div>
-<div class="slide" data-label="결과 창" data-thumb="images/game/result_final.jpg"><div class="stage two wide"><figure><span class="lbl">경기 결과(최종)</span><img src="images/game/result_final.jpg" width="1280" height="720" alt="최종 결과 창" loading="lazy"></figure><figure><span class="lbl">상세 기록(최종)</span><img src="images/game/result_detail.jpg" width="1280" height="720" alt="최종 상세 기록 팝업" loading="lazy"></figure></div><p class="cap">결과 창</p></div>
 <div class="slide" data-label="감옥 방" data-thumb="images/game/prison.jpg"><div class="stage "><figure><span class="lbl">인게임 화면</span><img src="images/game/prison.jpg" width="1280" height="720" alt="감옥 방 수감 중 화면" loading="lazy"></figure></div><p class="cap">감옥 방</p></div>
 </div>
 <div class="thumbs"></div>
@@ -652,31 +651,16 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 
 <h3 class="sec-title"><small>MORE WORK</small>그 밖의 작업</h3>
 <div class="items">
-<div class="item"><div class="ihead"><h4>결과 창과 라운드 HUD</h4><p>결과 창과 라운드 HUD의 와이어프레임을 Figma에서 그렸습니다.</p></div><div class="body">
-<ul class="plain kv" style="--kw:7.4em">
-<li><b>결과 창</b><span>종료 발표, 승패, 점수표, 개인 결과</span></li>
-<li><b>라운드 HUD</b><span>남은 시간, 역할, 관문 안내, 위험 표시</span></li>
-</ul>
-<div class="figs two">
-<figure><img src="images/game/ui_result.jpg" width="1280" height="720" alt="결과 창 시안(초기 와이어프레임)" loading="lazy"><figcaption><b>결과 창 초기 시안(최종과 다름)</b></figcaption></figure>
-<figure><img src="images/game/ui_hud.jpg" width="1280" height="720" alt="라운드 HUD 시안(초기 와이어프레임)" loading="lazy"><figcaption><b>라운드 HUD 초기 시안</b></figcaption></figure>
-</div>
-<div class="wb">
-<p class="lab why"><b>의도</b> 플레이어끼리 겨루는 게임에서 가장 중요한 것은 승패라고 보고, 결과 창은 플레이어 본인의 결과를 먼저 보여 주도록 구상했습니다. 승패, 개인 점수, MVP 여부 순으로 이어지도록 했습니다.</p>
-</div>
-<p class="lab how"><b>과정</b> 와이어프레임대로 구성과 기능을 AI(Claude Code)로 구현했고, 이후 팀원이 확장했습니다. 외형 스킨은 팀원 작업입니다.</p>
-</div></div>
-<div class="item"><div class="ihead"><h4>감옥 방, UI 문구, 튜토리얼</h4></div><div class="body">
+<div class="item"><div class="ihead"><h4>감옥 방, 튜토리얼</h4></div><div class="body">
 <ul class="plain kv" style="--kw:8.4em">
 <li><b>감옥 방</b><span>독립 감옥 방 씬의 초기 버전을 만들었습니다. 최종 게임에서 잡힌 야옹이는 맵과 떨어진 별도의 감옥 방으로 이동해 탈출 퍼즐을 풀고 돌아옵니다.</span></li>
-<li><b>UI 안내 문구</b><span>플레이어가 상황을 이해하도록 돕는 UI 문구를 다듬었습니다. 영어로 남은 UI 문자열을 한글 용어로 통일했고, 첫 실행 안내, 아이템전 가이드, 포획 감점 표시 등의 문구를 작성했습니다.</span></li>
 <li><b>튜토리얼</b><span>연습 방의 외형(장식, 라벨)을 보정했습니다.</span></li>
 </ul>
 <p class="lab how"><b>과정</b> 감옥 방의 초기 버전은 AI(Claude Code)로 만든 씬 생성 도구로 만들었습니다. 최종 게임의 감옥 방은 팀원이 프리팹으로 합치고 조명을 보정했습니다. 튜토리얼의 구조와 규칙 설계는 팀원이 맡았습니다.</p>
 </div></div>
 </div>
 
-<div class="note"><b>팀 협업에 대해.</b> 맵이 합쳐진 뒤에는 충돌 수정, 벽 이음새 보정, 최적화처럼 팀원이 함께 다듬은 부분이 많습니다. 인게임 HUD 중 점수 게이지, 미니맵, 마이크 표시와 타이틀 아트는 팀원 작업입니다. 마이크 표시의 아이콘 그림은 제가 만든 초기 HUD에서 가져간 것입니다.</div>
+<div class="note"><b>팀 협업에 대해.</b> 맵이 합쳐진 뒤에는 충돌 수정, 벽 이음새 보정, 최적화처럼 팀원이 함께 다듬은 부분이 많습니다. 인게임 HUD 중 점수 게이지, 미니맵, 마이크 표시와 타이틀 아트는 팀원 작업입니다.</div>
 <div class="note"><b>에셋 출처.</b> 맵의 3D 소품은 Synty Studios 에셋(POLYGON Office, Police Station, Heist, Generic, Shop Interiors)을 사용했습니다.</div>
 <h3 class="sec-title"><small>REFLECTION</small>회고</h3>
 <p>현재 조건에만 맞춰 맵을 만들었더니, 기능이나 이벤트가 추가될 때마다 맵을 다시 손봐야 했습니다. 다음에는 이후에 들어갈 만한 기능과 콘텐츠를 미리 예상해 보고, 그것을 반영할 여지를 남겨 두고 설계하려 합니다.</p>
