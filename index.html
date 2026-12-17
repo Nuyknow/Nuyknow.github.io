@@ -288,31 +288,33 @@ ul.plain.listen a:hover,ul.plain.listen a:focus-visible{border-color:var(--accen
 .sw-n{background:linear-gradient(135deg,#d6d6da 50%,#74747c 50%)}
 .sw-c{background:#e3c24a}
 .sw-x{background:#15151a}
-/* 프로젝트 목차: 좁은 화면은 바로가기 칩 줄, 넓은 화면(1340px 이상)은 왼쪽 여백의 고정 목차 */
+/* 프로젝트 목차: 좁은 화면은 상단 메뉴 아래에 따라오는 탭 줄, 넓은 화면(1340px 이상)은 왼쪽 여백의 고정 목차 */
 .proj{position:relative}
-.toc{margin:2px 0 4px}
-.toc-in{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
-.toc-lb{margin-right:4px;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--sub)}
-.toc-h,.toc-g{display:none}
-.toc a{margin:0;padding:3px 12px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--sub);font-size:13px;line-height:1.5;text-decoration:none;transition:border-color .15s,color .15s}
-.toc a:hover,.toc a:focus-visible{border-color:var(--accent);color:var(--accent)}
-.toc a.cur{border-color:var(--accent);color:var(--accent);background:var(--soft)}
-@media(max-width:700px){
-.toc-in{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.toc-lb,.toc-h,.toc-g{display:none}
+.toc a{margin:0;color:var(--sub);text-decoration:none;font-size:13.5px;line-height:1.5;transition:border-color .15s,color .15s}
+.toc a:hover,.toc a:focus-visible{color:var(--accent)}
+.toc a.cur{color:var(--accent);font-weight:600}
+@media(max-width:1339px){
+.toc{position:sticky;top:56px;z-index:4;margin:0 0 8px;background:var(--bg);border-bottom:1px solid var(--line)}
+.toc-in{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none}
 .toc-in::-webkit-scrollbar{display:none}
-.toc-lb,.toc a{flex:0 0 auto;white-space:nowrap}
+.toc a{flex:0 0 auto;white-space:nowrap;padding:11px 0 8px;border-bottom:3px solid transparent}
+.toc a.cur{border-bottom-color:var(--accent)}
+.toc-g+a,.toc-h+a{border-left:0;position:relative;margin-left:10px}
+.toc-g+a::before,.toc-h+a::before{content:"";position:absolute;left:-15px;top:14px;width:1px;height:14px;background:var(--line)}
+.item[id]{scroll-margin-top:112px}
 }
 @media(min-width:1340px){
+.item[id]{scroll-margin-top:72px}
 .toc{position:absolute;top:28px;bottom:0;left:-172px;width:148px;margin:0}
 .toc-in{position:sticky;top:80px;display:block;max-height:calc(100vh - 102px);overflow-y:auto;scrollbar-width:thin}
-.toc-lb{display:block;margin:0 0 6px}
+.toc-lb{display:block;margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--sub)}
 .toc-h{display:block;margin:14px 0 4px;font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--text)}
 .toc-g{display:block;margin:8px 0 2px;font-size:11.5px;color:var(--sub)}
 .toc a{display:block;padding:2px 0 2px 10px;border:0;border-left:2px solid var(--line);border-radius:0;background:none;font-size:13px;line-height:1.45}
 .toc a:hover,.toc a:focus-visible{border-left-color:var(--accent)}
 .toc a.cur{border-left-color:var(--accent);background:none;font-weight:600}
 }
-.item[id]{scroll-margin-top:72px}
 /* 홈 목록과 상세 화면 */
 .plist{display:grid;gap:8px;margin-top:18px}
 .prow{display:grid;grid-template-columns:280px minmax(0,1fr) 160px;column-gap:18px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--text);word-break:keep-all}
@@ -386,9 +388,11 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 /* 항목 머리 상자와 의도 막대 (이력서, 자기소개서와 같은 방식) */
 :root{--boxbg:#f2f4f9;--navy:#3d4a85;--navysoft:#c3c8de}
 @media (prefers-color-scheme:dark){:root{--boxbg:#1e2130;--navy:#9aa6da;--navysoft:#3d4468}}
-.item .ihead{max-width:760px;background:var(--boxbg);border-left:4px solid var(--navy);padding:14px 20px 15px;margin:0 0 18px}
+.item .ihead{background:var(--boxbg);border-left:4px solid var(--navy);padding:14px 20px 15px;margin:0 0 18px}
 .item .ihead h4{margin:0;font-size:13px;font-weight:600;line-height:1.6;color:var(--sub)}
 .item .ihead p{margin:2px 0 0;font-size:17px;font-weight:700;line-height:1.55;word-break:keep-all;overflow-wrap:break-word}
+.item .ihead.bare{background:none;border-left:0;padding:0;margin:0 0 14px}
+.item .ihead.bare h4{font-size:17px;font-weight:700;color:var(--text)}
 .item .wb{max-width:760px;border-left:4px solid var(--navysoft);padding:2px 0 2px 16px;margin:20px 0}
 .item .body>.wb:first-child{margin-top:0}
 .item .wb>:last-child{margin-bottom:0}
@@ -768,7 +772,7 @@ nav .who .home span{color:#8fa6ff;font-weight:600;font-size:12px;letter-spacing:
 
 <h3 class="sec-title"><small>MORE WORK</small>그 밖의 작업</h3>
 <div class="items">
-<div class="item"><div class="ihead"><h4>감옥 방, 튜토리얼</h4></div><div class="body">
+<div class="item"><div class="ihead bare"><h4>감옥 방, 튜토리얼</h4></div><div class="body">
 <ul class="plain kv" style="--kw:8.4em">
 <li><b>감옥 방</b><span>독립 감옥 방 씬의 초기 버전을 만들었습니다. 최종 게임에서 잡힌 야옹이는 맵과 떨어진 별도의 감옥 방으로 이동해 탈출 퍼즐을 풀고 돌아옵니다.</span></li>
 <li><b>튜토리얼</b><span>연습 방의 외형(장식, 라벨)을 보정했습니다.</span></li>
@@ -1398,13 +1402,15 @@ document.querySelectorAll('video.autoclip').forEach(function(v){
     lists.forEach(function(L){
       if(!L.proj.classList.contains('active')&&L.proj.offsetParent===null) return;
       var cur=null;
-      L.items.forEach(function(it){if(it.el.getBoundingClientRect().top<=120) cur=it;});
+      L.items.forEach(function(it){if(it.el.getBoundingClientRect().top<=130) cur=it;});
       if(!cur) cur=L.items[0];
       /* 페이지 끝에서는 마지막 항목이 위까지 올라오지 못하므로 마지막 항목을 강조 */
       if(window.innerHeight+window.pageYOffset>=document.documentElement.scrollHeight-2) cur=L.items[L.items.length-1];
       L.items.forEach(function(it){it.a.classList.toggle('cur',it===cur);});
       if(cur&&cur.a.scrollIntoView&&cur.a.offsetParent){
         var box=cur.a.parentNode;
+        /* 가로 탭 줄: 지금 항목이 가운데 오도록 옆으로 옮김 */
+        if(box.scrollWidth>box.clientWidth) box.scrollLeft=cur.a.offsetLeft-box.offsetLeft-(box.clientWidth-cur.a.offsetWidth)/2;
         if(box.scrollHeight>box.clientHeight){var r=cur.a.getBoundingClientRect(),b=box.getBoundingClientRect();if(r.top<b.top||r.bottom>b.bottom) box.scrollTop+=r.top-b.top-40;}
       }
     });
